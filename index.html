@@ -53,9 +53,9 @@
       padding: 45px 40px;
     }
 
-    /* Columna izquierda (Escritorio) */
+    /* Columna izquierda (Escritorio ampliada a la proporción visual del móvil) */
     aside.sidebar {
-      width: 190px;
+      width: 260px;
       flex-shrink: 0;
       margin-right: 30px;
     }
@@ -67,26 +67,26 @@
       flex-direction: column;
       align-items: flex-start;
       justify-content: flex-start;
-      padding-top: 105px;
+      padding-top: 85px;
       text-align: left;
     }
 
     .profile-pic {
-      width: 82px;
-      height: 82px;
+      width: 108px;
+      height: 108px;
       border-radius: 50%;
       object-fit: cover;
-      margin: 0 0 20px 0;
+      margin: 0 0 22px 0;
       display: block;
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
     }
 
     .site-title {
-      font-size: 0.85rem;
+      font-size: 1.15rem;
       font-weight: normal;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: #a8a8a8;
+      color: #cccccc;
       margin: 0;
     }
 
@@ -95,9 +95,9 @@
       text-decoration: none;
     }
 
-    /* Menú vertical */
+    /* Menú vertical con tipografía equiparada al móvil */
     nav.main-menu {
-      margin-top: 34px;
+      margin-top: 38px;
     }
 
     nav.main-menu ul {
@@ -105,7 +105,7 @@
     }
 
     nav.main-menu li {
-      margin-bottom: 14px;
+      margin-bottom: 18px;
     }
 
     nav.main-menu li:last-child {
@@ -114,8 +114,8 @@
 
     nav.main-menu a {
       text-decoration: none;
-      color: #7c7c7c;
-      font-size: 0.95rem;
+      color: #8c8c8c;
+      font-size: 1.3rem;
       transition: color 0.15s ease;
     }
 
@@ -127,7 +127,7 @@
 
     /* Icono Vimeo */
     .social-links {
-      margin-top: 34px;
+      margin-top: 38px;
     }
 
     .social-links a {
@@ -141,8 +141,8 @@
     }
 
     .social-links img {
-      width: 24px;
-      height: 24px;
+      width: 30px;
+      height: 30px;
       display: block;
     }
 
@@ -277,6 +277,11 @@
       .social-links {
         margin-top: 30px;
         text-align: left;
+      }
+
+      .social-links img {
+        width: 24px;
+        height: 24px;
       }
 
       main.content {
