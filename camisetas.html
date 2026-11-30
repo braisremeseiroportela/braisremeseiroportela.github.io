@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>I. Camisetas — BRAIS R. P.</title>
-     <style>
+  <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       background-color: #1c1c1c;
@@ -53,14 +53,9 @@
     .social-links a:hover { opacity: 1; }
     .social-links img { width: 30px; height: 30px; display: block; }
 
-    /* Contenedor de portada y ventana de cada sección con su textura */
+    /* Contenedor de portada y ventana de cada sección */
     main.content {
       flex: 1; display: flex; flex-direction: column; align-items: center; padding-top: 55px;
-    }
-    .artwork-container { width: 100%; max-width: 780px; }
-    .artwork-container img {
-      width: 100%; height: auto; display: block; margin-bottom: 40px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
     }
     .post-box {
       width: 100%;
@@ -70,27 +65,29 @@
       background-size: cover;
       background-position: center top;
       background-repeat: repeat-y;
-      padding: 50px 55px 70px 55px;
+      padding: 50px 55px 75px 55px;
       box-shadow: 0 10px 35px rgba(0, 0, 0, 0.65);
     }
     .section-roman-title {
       font-size: 1.35rem;
       font-weight: normal;
       color: #a8a8a8;
-      margin-bottom: 42px;
+      margin-bottom: 45px;
       text-align: left;
     }
+    /* Separación uniforme entre obras */
     .artwork-entry {
       text-align: center;
-      margin-bottom: 80px;
+      margin-bottom: 85px;
     }
     .artwork-entry:last-child {
       margin-bottom: 0;
     }
+    /* Separación uniforme entre el texto y su primera imagen */
     .artwork-caption {
       font-size: 1.05rem;
       color: #9e9e9e;
-      margin-bottom: 22px;
+      margin-bottom: 26px;
       line-height: 1.6;
       text-align: left;
     }
@@ -102,19 +99,17 @@
     .artwork-caption a:hover {
       color: #ffffff;
     }
+    /* Separación uniforme entre imágenes de una misma obra */
     .artwork-images {
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 26px;
+      gap: 30px;
     }
     .artwork-entry a.img-link {
       display: inline-block;
-      max-width: 600px;
+      max-width: 580px;
       width: 100%;
-    }
-    .artwork-entry a.img-link.disc-format {
-      max-width: 320px;
     }
     .artwork-entry img {
       width: 100%;
@@ -122,9 +117,6 @@
       display: block;
       margin: 0 auto;
       box-shadow: 0 6px 24px rgba(0, 0, 0, 0.65);
-    }
-    .artwork-entry a.img-link.disc-format img {
-      box-shadow: none;
     }
 
     /* ==========================================================
@@ -172,11 +164,11 @@
       .social-links { margin-top: 32px; text-align: left; }
       .social-links img { width: 24px; height: 24px; }
       main.content { padding-top: 10px; }
-      .post-box { padding: 32px 22px 48px 22px; }
-      .section-roman-title { margin-bottom: 30px; }
-      .artwork-entry { margin-bottom: 60px; }
-      .artwork-caption { margin-bottom: 18px; }
-      .artwork-images { gap: 20px; }
+      .post-box { padding: 32px 22px 50px 22px; }
+      .section-roman-title { margin-bottom: 32px; }
+      .artwork-entry { margin-bottom: 65px; }
+      .artwork-caption { margin-bottom: 20px; }
+      .artwork-images { gap: 22px; }
     }
   </style>
 </head>
@@ -226,18 +218,24 @@
         <h2 class="section-roman-title">I.</h2>
 
         <div class="artwork-entry">
-          <p class="artwork-caption">Camiseta para la banda <a href="https://www.metal-archives.com/bands/Bodybag/3540398440" target="_blank" rel="noopener">Bodybag</a> (2016).</p>
-          <a href="01/01.jpg" target="_blank" rel="noopener" class="img-link">
-            <img src="01/01.jpg" alt="Camiseta para la banda Bodybag (2016)" loading="lazy">
-          </a>
+          <p class="artwork-caption">Camiseta para la banda <a href="https://metal-archives.com" target="_blank" rel="noopener">Bodybag</a> (2016).</p>
+          <div class="artwork-images">
+            <a href="01/01.jpg" target="_blank" rel="noopener" class="img-link">
+              <img src="01/01.jpg" alt="Camiseta para la banda Bodybag (2016)" loading="lazy">
+            </a>
+          </div>
         </div>
 
         <div class="artwork-entry">
           <p class="artwork-caption">Camiseta para la banda Ars Magna Umbrae (2017).</p>
-          <a href="01/02.jpg" target="_blank" rel="noopener" class="img-link">
-            <img src="01/02.jpg" alt="Camiseta para la banda Ars Magna Umbrae (2017)" loading="lazy">
-          </a>
+          <div class="artwork-images">
+            <a href="01/02.jpg" target="_blank" rel="noopener" class="img-link">
+              <img src="01/02.jpg" alt="Camiseta para la banda Ars Magna Umbrae (2017)" loading="lazy">
+            </a>
+          </div>
         </div>
+
+        <!-- AÑADE AQUÍ EL RESTO DE CAMISETAS COPIANDO EL MISMO BLOQUE -->
 
       </div>
     </main>
@@ -265,17 +263,3 @@
         const target = document.elementFromPoint(touch.clientX, touch.clientY);
         menuLinks.forEach(link => link.classList.remove('touch-hover'));
         if (target && target.closest('#mainMenu a')) {
-          target.closest('#mainMenu a').classList.add('touch-hover');
-        }
-      }
-    }
-
-    sidebar.addEventListener('touchstart', highlightTouchLink, { passive: true });
-    sidebar.addEventListener('touchmove', highlightTouchLink, { passive: true });
-    sidebar.addEventListener('touchend', function() {
-      menuLinks.forEach(link => link.classList.remove('touch-hover'));
-    });
-  </script>
-
-</body>
-</html>
