@@ -47,22 +47,22 @@
       padding: 45px 40px;
     }
 
-    /* Columna izquierda (190px exactos para centrar BRAIS R. P. sobre el menú) */
+    /* Columna izquierda */
     aside.sidebar {
       width: 190px;
       flex-shrink: 0;
       margin-right: 30px;
     }
 
-    /* Bloque de perfil centrado sobre el eje exacto del menú */
+    /* Bloque de perfil alineado a la izquierda con el menú */
     .profile-block {
       width: 100%;
       height: 315px; /* 45px padding + 315px = 360px (línea divisoria exacta) */
       display: flex;
       flex-direction: column;
-      align-items: center;
+      align-items: flex-start;
       justify-content: center;
-      text-align: center;
+      text-align: left;
     }
 
     .profile-pic {
@@ -70,7 +70,7 @@
       height: 82px;
       border-radius: 50%;
       object-fit: cover;
-      margin: 0 auto 20px auto;
+      margin: 0 0 20px 0;
       display: block;
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
     }
@@ -118,7 +118,7 @@
       color: #b8b8b8;
     }
 
-    /* Icono Vimeo a 34px debajo de VIII. Series (simétrico con el margen superior) */
+    /* Icono Vimeo a 34px debajo de VIII. Series */
     .social-links {
       margin-top: 34px;
     }
@@ -177,8 +177,13 @@
       }
       .profile-block {
         height: auto;
+        align-items: center;
+        text-align: center;
         padding-top: 10px;
         margin-bottom: 35px;
+      }
+      .profile-pic {
+        margin: 0 auto 20px auto;
       }
       nav.main-menu {
         margin-top: 0;
