@@ -241,12 +241,13 @@
     </main>
   </div>
 
-  <script>
+<script>
     const menuToggle = document.getElementById('menuToggle');
     const sidebar = document.getElementById('sidebar');
     const menuLinks = document.querySelectorAll('#mainMenu a');
 
     menuToggle.addEventListener('click', function(e) {
+      e.preventDefault();
       e.stopPropagation();
       document.body.classList.toggle('sidebar-open');
     });
@@ -259,7 +260,7 @@
 
     function highlightTouchLink(e) {
       if (e.touches && e.touches.length > 0) {
-        const touch = e.touches[0];
+        const touch = e.touches;
         const target = document.elementFromPoint(touch.clientX, touch.clientY);
         menuLinks.forEach(function(link) {
           link.classList.remove('touch-hover');
@@ -272,3 +273,10 @@
 
     sidebar.addEventListener('touchstart', highlightTouchLink, { passive: true });
     sidebar.addEventListener('touchmove', highlightTouchLink, { passive: true });
+    sidebar.addEventListener('touchend', function() {
+      menuLinks.forEach(function(link) {
+        link.classList.remove('touch-hover');
+      });
+    });
+  </script>
+</body>
