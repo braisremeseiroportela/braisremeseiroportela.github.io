@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brais R. P. — Portfolio</title>
+  <style>
+    :root {
+      --bg-color: #ffffff;
+      --text-color: #111111;
+      --muted-color: #666666;
+      --border-color: #eaeaea;
+      --sidebar-width: 260px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      line-height: 1.6;
+      display: flex;
+      min-height: 100vh;
+    }
+
+    /* Barra lateral izquierda */
+    aside.sidebar {
+      width: var(--sidebar-width);
+      padding: 40px 30px;
+      border-right: 1px solid var(--border-color);
+      position: fixed;
+      height: 100vh;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .profile-header {
+      margin-bottom: 30px;
+    }
+
+    .profile-pic {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .site-title {
+      font-size: 1.15rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin-bottom: 4px;
+    }
+
+    .site-title a {
+      text-decoration: none;
+      color: var(--text-color);
+    }
+
+    nav.main-menu ul {
+      list-style: none;
+    }
+
+    nav.main-menu li {
+      margin-bottom: 10px;
+    }
+
+    nav.main-menu a {
+      text-decoration: none;
+      color: var(--muted-color);
+      font-size: 0.92rem;
+      transition: color 0.2s ease;
+    }
+
+    nav.main-menu a:hover,
+    nav.main-menu a.active {
+      color: var(--text-color);
+      font-weight: 500;
+    }
+
+    .social-links {
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .social-links img {
+      height: 18px;
+      width: auto;
+      opacity: 0.8;
+      transition: opacity 0.2s;
+    }
+
+    .social-links img:hover {
+      opacity: 1;
+    }
+
+    /* Contenido principal */
+    main.content {
+      margin-left: var(--sidebar-width);
+      flex: 1;
+      padding: 40px 60px;
+      max-width: 1100px;
+    }
+
+    .artwork-container img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin-bottom: 24px;
+    }
+
+    /* Adaptación móvil */
+    @media (max-width: 768px) {
+      body {
+        flex-direction: column;
+      }
+      aside.sidebar {
+        position: static;
+        width: 100%;
+        height: auto;
+        border-right: none;
+        border-bottom: 1px solid var(--border-color);
+        padding: 24px 20px;
+      }
+      nav.main-menu ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+      }
+      nav.main-menu li {
+        margin-bottom: 0;
+      }
+      main.content {
+        margin-left: 0;
+        padding: 24px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <aside class="sidebar">
+    <div>
+      <div class="profile-header">
+        <img src="https://googleusercontent.com" alt="Brais R. P." class="profile-pic">
+        <h1 class="site-title"><a href="/">Brais R. P.</a></h1>
+      </div>
+
+      <nav class="main-menu">
+        <ul>
+          <li><a href="/" class="active">Portada</a></li>
+          <li><a href="#camisetas">I. Camisetas</a></li>
+          <li><a href="#cd-lp-cintas">II. CD, LP y cintas</a></li>
+          <li><a href="#collages">III. Collages</a></li>
+          <li><a href="#fanzines">IV. Fanzines</a></li>
+          <li><a href="#flyers">V. Flyers</a></li>
+          <li><a href="#fotografia">VI. Fotografía</a></li>
+          <li><a href="#posteres">VII. Pósteres</a></li>
+          <li><a href="#series">VIII. Series</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="social-links">
+      <a href="https://vimeo.com" target="_blank" rel="noopener">
+        <img src="https://googleusercontent.com" alt="Vimeo">
+      </a>
+    </div>
+  </aside>
+
+  <main class="content">
+    <div class="artwork-container">
+      <img src="https://googleusercontent.com" alt="Portada Brais R. P.">
+    </div>
+  </main>
+
+</body>
+</html>
