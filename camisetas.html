@@ -21,16 +21,11 @@
       background-size: cover; background-position: center top; background-repeat: no-repeat;
       z-index: 0;
     }
-    .mobile-menu-toggle {
-        display: flex; align-items: center; justify-content: center;
-        position: fixed; top: 16px; left: 16px; z-index: 9999;
-        background: transparent; border: none; color: #b8b8b8;
-        cursor: pointer; padding: 10px;
-        -webkit-tap-highlight-color: transparent;
-      }
-      .mobile-menu-toggle svg {
-        pointer-events: none;
-      }
+    .mobile-menu-toggle { display: none; }
+    .layout {
+      position: relative; z-index: 1; display: flex;
+      max-width: 1400px; margin: 0 auto; padding: 45px 40px;
+    }
     aside.sidebar { width: 260px; flex-shrink: 0; margin-right: 30px; }
     .profile-block {
       width: 100%; height: 315px; display: flex; flex-direction: column;
@@ -58,7 +53,7 @@
     .social-links a:hover { opacity: 1; }
     .social-links img { width: 30px; height: 30px; display: block; }
 
-    /* Contenedor de ventana de sección con su textura */
+    /* Contenedor de ventana de cada sección */
     main.content {
       flex: 1; display: flex; flex-direction: column; align-items: center; padding-top: 55px;
     }
@@ -128,11 +123,12 @@
       .top-banner { height: 240px; }
       .mobile-menu-toggle {
         display: flex; align-items: center; justify-content: center;
-        position: fixed; top: 18px; left: 18px; z-index: 1002;
+        position: fixed; top: 16px; left: 16px; z-index: 9999;
         background: transparent; border: none; color: #b8b8b8;
-        cursor: pointer; padding: 6px; transition: color 0.2s ease;
+        cursor: pointer; padding: 10px;
         -webkit-tap-highlight-color: transparent;
       }
+      .mobile-menu-toggle svg { pointer-events: none; }
       .mobile-menu-toggle:hover, .mobile-menu-toggle:active { color: #ffffff; }
       aside.sidebar {
         position: fixed; top: 0; left: 0; width: 100vw; height: 100vh;
@@ -220,7 +216,7 @@
         <h2 class="section-roman-title">I.</h2>
 
         <div class="artwork-entry">
-          <p class="artwork-caption">Camiseta para la banda <a href="https://www.metal-archives.com/bands/Bodybag/3540398440" target="_blank" rel="noopener">Bodybag</a> (2016).</p>
+          <p class="artwork-caption">Camiseta para la banda <a href="https://metal-archives.com" target="_blank" rel="noopener">Bodybag</a> (2016).</p>
           <div class="artwork-images">
             <a href="01/01.jpg" target="_blank" rel="noopener" class="img-link">
               <img src="01/01.jpg" alt="Camiseta para la banda Bodybag (2016)" loading="lazy">
@@ -241,7 +237,7 @@
     </main>
   </div>
 
-<script>
+  <script>
     const menuToggle = document.getElementById('menuToggle');
     const sidebar = document.getElementById('sidebar');
     const menuLinks = document.querySelectorAll('#mainMenu a');
@@ -272,11 +268,13 @@
     }
 
     sidebar.addEventListener('touchstart', highlightTouchLink, { passive: true });
-    sidebar.addEventListener('touchmove', highlightTouchLink, { passive: true });
+        sidebar.addEventListener('touchmove', highlightTouchLink, { passive: true });
     sidebar.addEventListener('touchend', function() {
       menuLinks.forEach(function(link) {
         link.classList.remove('touch-hover');
       });
     });
   </script>
+
 </body>
+</html>
