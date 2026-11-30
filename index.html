@@ -116,11 +116,12 @@
       text-decoration: none;
       color: #7c7c7c;
       font-size: 0.95rem;
-      transition: color 0.2s ease;
+      transition: color 0.15s ease;
     }
 
     nav.main-menu a:hover,
-    nav.main-menu a.active {
+    nav.main-menu a.active,
+    nav.main-menu a.touch-hover {
       color: #ffffff;
     }
 
@@ -268,7 +269,8 @@
       nav.main-menu a:hover,
       nav.main-menu a:active,
       nav.main-menu a:focus,
-      nav.main-menu a.active {
+      nav.main-menu a.active,
+      nav.main-menu a.touch-hover {
         color: #ffffff;
       }
 
@@ -304,7 +306,7 @@
         <h1 class="site-title"><a href="index.html">BRAIS R. P.</a></h1>
       </div>
 
-      <nav class="main-menu">
+      <nav class="main-menu" id="mainMenu">
         <ul>
           <li><a href="index.html" class="active">Portada</a></li>
           <li><a href="camisetas.html">I. Camisetas</a></li>
@@ -335,6 +337,7 @@
   <script>
     const menuToggle = document.getElementById('menuToggle');
     const sidebar = document.getElementById('sidebar');
+    const menuLinks = document.querySelectorAll('#mainMenu a');
 
     menuToggle.addEventListener('click', function(e) {
       e.stopPropagation();
@@ -346,6 +349,24 @@
       if (e.target === sidebar) {
         document.body.classList.remove('sidebar-open');
       }
+    });
+
+    // Iluminar en blanco al tocar o deslizar el dedo sobre las secciones en móvil
+    function highlightTouchLink(e) {
+      if (e.touches.length > 0) {
+        const touch = e.touches[0];
+        const target = document.elementFromPoint(touch.clientX, touch.clientY);
+        menuLinks.forEach(link => link.classList.remove('touch-hover'));
+        if (target && target.closest('#mainMenu a')) {
+          target.closest('#mainMenu a').classList.add('touch-hover');
+        }
+      }
+    }
+
+    sidebar.addEventListener('touchstart', highlightTouchLink, { passive: true });
+    sidebar.addEventListener('touchmove', highlightTouchLink, { passive: true });
+    sidebar.addEventListener('touchend', function() {
+      menuLinks.forEach(link => link.classList.remove('touch-hover'));
     });
   </script>
 
