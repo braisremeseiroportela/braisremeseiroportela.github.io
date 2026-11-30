@@ -190,9 +190,11 @@
         cursor: pointer;
         padding: 6px;
         transition: color 0.2s ease;
+        -webkit-tap-highlight-color: transparent;
       }
 
-      .mobile-menu-toggle:hover {
+      .mobile-menu-toggle:hover,
+      .mobile-menu-toggle:active {
         color: #ffffff;
       }
 
@@ -252,16 +254,21 @@
       }
 
       nav.main-menu li {
-        margin-bottom: 16px;
+        margin-bottom: 14px;
       }
 
       nav.main-menu a {
         font-size: 1.05rem;
         color: #9e9e9e;
+        display: inline-block;
+        padding: 4px 0;
+        -webkit-tap-highlight-color: transparent;
       }
 
-      nav.main-menu a.active,
-      nav.main-menu a:hover {
+      nav.main-menu a:hover,
+      nav.main-menu a:active,
+      nav.main-menu a:focus,
+      nav.main-menu a.active {
         color: #ffffff;
       }
 
