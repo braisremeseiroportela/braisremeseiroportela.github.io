@@ -54,14 +54,15 @@
       margin-right: 30px;
     }
 
-    /* Bloque de perfil alineado a la izquierda con el menú */
+    /* Bloque de perfil alineado a la izquierda y situado a 1/4 de la altura de cabecera */
     .profile-block {
       width: 100%;
       height: 315px; /* 45px padding + 315px = 360px (línea divisoria exacta) */
       display: flex;
       flex-direction: column;
       align-items: flex-start;
-      justify-content: center;
+      justify-content: flex-start;
+      padding-top: 45px; /* 45px del layout + 45px aquí = 90px (mitad de la mitad de 360px) */
       text-align: left;
     }
 
