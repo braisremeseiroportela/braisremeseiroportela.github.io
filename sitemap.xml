@@ -1,47 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://sitemaps.org">
   <url>
-    <loc>https://github.io/</loc>
+    <loc>https://github.io</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://github.io/camisetas.html</loc>
+    <loc>https://github.iocamisetas.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://github.io/cd-lp-cintas.html</loc>
+    <loc>https://github.iocd-lp-cintas.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://github.io/collages.html</loc>
+    <loc>https://github.iocollages.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://github.io/fanzines.html</loc>
+    <loc>https://github.iofanzines.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://github.io/flyers.html</loc>
+    <loc>https://github.ioflyers.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://github.io/fotografia.html</loc>
+    <loc>https://github.iofotografia.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://github.io/posteres.html</loc>
+    <loc>https://github.ioposteres.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://github.io/series.html</loc>
+    <loc>https://github.ioseries.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
   </url>
