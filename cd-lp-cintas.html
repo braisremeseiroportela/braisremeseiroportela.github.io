@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>II. CD, LP y cintas — BRAIS R. P.</title>
-  <style>
+    <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       background-color: #1c1c1c;
@@ -53,9 +53,14 @@
     .social-links a:hover { opacity: 1; }
     .social-links img { width: 30px; height: 30px; display: block; }
 
-    /* Contenedor de ventana de sección con su textura */
+    /* Contenedor de portada y ventana de cada sección */
     main.content {
       flex: 1; display: flex; flex-direction: column; align-items: center; padding-top: 55px;
+    }
+    .artwork-container { width: 100%; max-width: 780px; }
+    .artwork-container img {
+      width: 100%; height: auto; display: block; margin-bottom: 40px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
     }
     .post-box {
       width: 100%;
@@ -65,27 +70,29 @@
       background-size: cover;
       background-position: center top;
       background-repeat: repeat-y;
-      padding: 50px 55px 70px 55px;
+      padding: 50px 55px 75px 55px;
       box-shadow: 0 10px 35px rgba(0, 0, 0, 0.65);
     }
     .section-roman-title {
       font-size: 1.35rem;
       font-weight: normal;
       color: #a8a8a8;
-      margin-bottom: 42px;
+      margin-bottom: 45px;
       text-align: left;
     }
+    /* Separación uniforme entre obras */
     .artwork-entry {
       text-align: center;
-      margin-bottom: 80px;
+      margin-bottom: 85px;
     }
     .artwork-entry:last-child {
       margin-bottom: 0;
     }
+    /* Separación uniforme entre el texto y su primera imagen */
     .artwork-caption {
       font-size: 1.05rem;
       color: #9e9e9e;
-      margin-bottom: 22px;
+      margin-bottom: 26px;
       line-height: 1.6;
       text-align: left;
     }
@@ -97,15 +104,16 @@
     .artwork-caption a:hover {
       color: #ffffff;
     }
+    /* Separación uniforme entre imágenes de una misma obra */
     .artwork-images {
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 26px;
+      gap: 30px;
     }
     .artwork-entry a.img-link {
       display: inline-block;
-      max-width: 600px;
+      max-width: 580px;
       width: 100%;
     }
     .artwork-entry a.img-link.disc-format {
@@ -167,11 +175,11 @@
       .social-links { margin-top: 32px; text-align: left; }
       .social-links img { width: 24px; height: 24px; }
       main.content { padding-top: 10px; }
-      .post-box { padding: 32px 22px 48px 22px; }
-      .section-roman-title { margin-bottom: 30px; }
-      .artwork-entry { margin-bottom: 60px; }
-      .artwork-caption { margin-bottom: 18px; }
-      .artwork-images { gap: 20px; }
+      .post-box { padding: 32px 22px 50px 22px; }
+      .section-roman-title { margin-bottom: 32px; }
+      .artwork-entry { margin-bottom: 65px; }
+      .artwork-caption { margin-bottom: 20px; }
+      .artwork-images { gap: 22px; }
     }
   </style>
 </head>
