@@ -52,7 +52,7 @@
     .social-links a:hover { opacity: 1; }
     .social-links img { width: 30px; height: 30px; display: block; }
 
-       /* Contenedor de ventana de cada sección */
+    /* Contenedor de ventana de cada sección */
     main.content {
       flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; padding-top: 55px;
     }
@@ -127,12 +127,12 @@
       align-items: center;
       gap: 38px;
     }
-    .artwork-entry a.img-link {
+    a.img-link {
       display: inline-block;
       max-width: 580px;
       width: 100%;
     }
-    .artwork-entry img {
+    a.img-link img {
       width: 100%;
       height: auto;
       display: block;
@@ -191,7 +191,8 @@
       .artwork-entry,
       .artwork-caption,
       .artwork-description,
-      .artwork-images { width: 100%; max-width: 100%; }
+      .artwork-images,
+      a.img-link { width: 100%; max-width: 100%; }
       .artwork-entry { margin-bottom: 28px; }
       .artwork-caption { margin-bottom: 28px; }
       .artwork-description { margin-bottom: 28px; }
@@ -199,6 +200,7 @@
     }
   </style>
 </head>
+
 
 <body>
 
@@ -266,6 +268,25 @@
             <img src="06/05.jpg" alt="Tiempo inánime 05 (2019)" loading="lazy">
           </a>
         </div>
+                <!-- DEVIL'S BLITZKRIEG -->
+        <p class="artwork-caption"><i>Devil's Blitzkrieg</i> (2025).</p>
+        <p class="artwork-description">Desde la Biblia hasta su repercusión en la cultura popular contemporánea Satán siempre ha sido considerado como el elemento necesario para comprender la dicotomía divina ya que sin el bien no existiría el mal y viceversa. Partiendo de una visión personal, pero no ausente de tópicos que siempre han funcionado como puede ser la relación entre el demonio y la música, <i>Devil's Blitzkrieg</i> actúa como un catalizador de una fuente de energía primordial admirada y amada por algunos y repudiada y temida por otros. Hasta aquí todos conocemos la historia de la sublevación que terminó con la expulsión del cielo y la condenación eterna, sin embargo, ¿En qué medida nos afecta esta creencia directa e indirectamente?<br><br>He tomado como referencia el luciferismo y satanismo ateísta referidos a la transformación personal que conlleva a la liberación de lo terrenal y a los excesos de lo carnal que a veces culminan en sacrificios. Mediante un asalto visual formado por cuatro imágenes basadas en el simbolismo ocultista y en el lenguaje gráfico de la psicodelia, la obra deambula entre lo sacro profanado y la devoción inversa, o la imposibilidad de poder salir de la celebración a voluntad.</p>
+
+        <div class="artwork-images" style="margin-bottom: 38px;">
+          <a href="06/06.jpg" target="_blank" rel="noopener" class="img-link">
+            <img src="06/06.jpg" alt="Devil's Blitzkrieg 06 (2025)" loading="lazy">
+          </a>
+          <a href="06/07.jpg" target="_blank" rel="noopener" class="img-link">
+            <img src="06/07.jpg" alt="Devil's Blitzkrieg 07 (2025)" loading="lazy">
+          </a>
+          <a href="06/08.jpg" target="_blank" rel="noopener" class="img-link">
+            <img src="06/08.jpg" alt="Devil's Blitzkrieg 08 (2025)" loading="lazy">
+          </a>
+          <a href="06/09.jpg" target="_blank" rel="noopener" class="img-link">
+            <img src="06/09.jpg" alt="Devil's Blitzkrieg 09 (2025)" loading="lazy">
+          </a>
+        </div>
+
     
   <script>
     const menuToggle = document.getElementById('menuToggle');
