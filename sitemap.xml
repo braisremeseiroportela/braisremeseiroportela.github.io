@@ -1,55 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-
-  <url>
-       <loc>https://braisremeseiroportela.github.io/</loc>
-       <lastmod>2026-12-01T06:24:06+00:00</lastmod>
-       <priority>1.0000</priority>
-  </url>
-  <url>
-       <loc>https://braisremeseiroportela.github.io/index.html</loc>
-       <lastmod>2026-12-01T06:24:06+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://braisremeseiroportela.github.io/camisetas.html</loc>
-       <lastmod>2026-12-01T06:24:06+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://braisremeseiroportela.github.io/cd-lp-cintas.html</loc>
-       <lastmod>2026-12-01T06:24:06+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://braisremeseiroportela.github.io/collages.html</loc>
-       <lastmod>2026-12-01T06:24:06+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://braisremeseiroportela.github.io/fanzines.html</loc>
-       <lastmod>2026-12-01T06:24:06+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://braisremeseiroportela.github.io/flyers.html</loc>
-       <lastmod>2026-12-01T06:24:06+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://braisremeseiroportela.github.io/fotografia.html</loc>
-       <lastmod>2026-12-01T06:24:06+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://braisremeseiroportela.github.io/posteres.html</loc>
-       <lastmod>2026-12-01T06:24:06+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://braisremeseiroportela.github.io/series.html</loc>
-       <lastmod>2026-12-01T06:24:06+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url>
+<loc>https://github.io/</loc>
+<lastmod>2026-12-01T07:46:37+01:00</lastmod>
+</url>
+<url>
+<loc>https://github.io/camisetas.html</loc>
+<lastmod>2026-12-01T07:46:37+01:00</lastmod>
+</url>
+<url>
+<loc>https://github.io/cd-lp-cintas.html</loc>
+<lastmod>2026-12-01T07:46:37+01:00</lastmod>
+</url>
+<url>
+<loc>https://github.io/collages.html</loc>
+<lastmod>2026-12-01T07:46:37+01:00</lastmod>
+</url>
+<url>
+<loc>https://github.io/fanzines.html</loc>
+<lastmod>2026-12-01T07:46:37+01:00</lastmod>
+</url>
+<url>
+<loc>https://github.io/flyers.html</loc>
+<lastmod>2026-12-01T07:46:37+01:00</lastmod>
+</url>
+<url>
+<loc>https://github.io/fotografia.html</loc>
+<lastmod>2026-12-01T07:46:37+01:00</lastmod>
+</url>
+<url>
+<loc>https://github.io/google54b74ae40b43dfb3.html</loc>
+<lastmod>2026-12-01T07:46:37+01:00</lastmod>
+</url>
+<url>
+<loc>https://github.io/posteres.html</loc>
+<lastmod>2026-12-01T07:46:37+01:00</lastmod>
+</url>
+<url>
+<loc>https://github.io/series.html</loc>
+<lastmod>2026-12-01T07:46:37+01:00</lastmod>
+</url>
 </urlset>
