@@ -33,10 +33,11 @@
       max-width: 1400px; margin: 0 auto; padding: 45px 40px;
     }
     aside.sidebar { width: 260px; flex-shrink: 0; margin-right: 30px; }
-    .profile-block {
+        .profile-block {
       width: 100%; height: 315px; display: flex; flex-direction: column;
-      align-items: flex-start; justify-content: flex-start; padding-top: 85px; text-align: left;
+      align-items: flex-start; justify-content: flex-start; padding-top: 130px; text-align: left;
     }
+
     .profile-pic {
       width: 108px; height: 108px; border-radius: 50%; object-fit: cover;
       margin: 0 0 22px 0; display: block; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
@@ -214,10 +215,10 @@
   </button>
 
   <div class="layout" id="mainLayout">
-    <aside class="sidebar" id="sidebar">
+       <aside class="sidebar" id="sidebar">
       <div class="profile-block">
-        <img src="Profile.jpg" alt="BRAIS R. P." class="profile-pic">
-        <h1 class="site-title">BRAIS R. P.</h1>
+        <img src="Profile.jpg" alt="Brais R. P." class="profile-pic">
+        <h1 class="site-title" style="text-transform: none;">Brais R. P.</h1>
       </div>
 
       <nav class="main-menu" id="mainMenu">
@@ -231,16 +232,23 @@
           <li><a href="fotografia.html">VI. Fotografía</a></li>
           <li><a href="posteres.html">VII. Pósteres</a></li>
           <li><a href="series.html">VIII. Series</a></li>
+          <li>
+            <a href="https://vimeo.com" target="_blank" rel="noopener" title="Vimeo">
+              <img src="Iconos/Vimeo.svg" alt="Vimeo" style="width: 30px; height: 30px; display: block; opacity: 0.75;">
+            </a>
+          </li>
         </ul>
+
+        <!-- GIF de Vampyr con exactamente las mismas medidas que Profile.jpg -->
+        <div style="margin-top: 28px;">
+          <img src="Vampyr.gif" 
+               alt="Vampyr GIF" 
+               class="profile-pic"
+               style="margin: 0; filter: contrast(0.75) brightness(0.8);">
+        </div>
       </nav>
-
-           <div class="social-links">
-        <a href="https://vimeo.com/253086363" target="_blank" rel="noopener" title="Vimeo">
-          <img src="Iconos/Vimeo.svg" alt="Vimeo">
-        </a>
-      </div>
-
     </aside>
+
 
     <main class="content">
       <div class="post-box">
