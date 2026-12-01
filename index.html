@@ -125,6 +125,8 @@
       main.content { width: 100%; max-width: 100%; padding-top: 10px; }
     }
   </style>
+  <!-- Fuente gótica desde Google Fonts -->
+  <link href="https://googleapis.com" rel="stylesheet">
 </head>
 <body>
 
@@ -139,11 +141,11 @@
     </svg>
   </button>
 
-  <div class="layout" id="mainLayout">
+ <div class="layout" id="mainLayout">
     <aside class="sidebar" id="sidebar">
       <div class="profile-block">
         <img src="Profile.jpg" alt="BRAIS R. P." class="profile-pic">
-        <h1 class="site-title">BRAIS R. P.</h1>
+        <h1 class="site-title" style="font-family: 'UnifrakturMaguntia', serif; font-size: 26px; letter-spacing: 1px; font-weight: normal; margin-top: 12px;">BRAIS R. P.</h1>
       </div>
 
       <nav class="main-menu" id="mainMenu">
@@ -166,13 +168,13 @@
           </li>
         </ul>
 
-<!-- GIF de Vampyr igualado a 100px -->
-<div style="margin-top: 25px;">
-  <img src="Vampyr.gif" 
-       alt="Vampyr GIF" 
-       style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; display: block; margin: 0; filter: contrast(0.75) brightness(0.8);">
-</div>
-
+<!-- GIF de Vampyr usando la misma clase que tu foto de perfil -->
+        <div style="margin-top: 25px;">
+          <img src="Vampyr.gif" 
+               alt="Vampyr GIF" 
+               class="profile-pic"
+               style="object-fit: cover; display: block; margin: 0; filter: contrast(0.75) brightness(0.8);">
+        </div>
 
       </nav>
 
