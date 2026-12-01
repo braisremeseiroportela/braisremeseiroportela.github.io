@@ -171,20 +171,24 @@
     <main class="content">
       <div class="artwork-container">
         <img src="Portada.jpg" alt="BRAIS R. P. - Portada">
-    <!-- Primer GIF (Vampyr) -->
+<!-- Contenedor principal centrado que une ambos GIFs -->
 <div style="text-align: center; margin-top: 25px;">
-  <!-- El contenedor negro sirve de base oscura -->
-  <div style="width: 110px; height: 160px; background-color: #000000; display: inline-block; overflow: hidden;">
+  
+  <!-- Marco cuadrado que actúa como lienzo único -->
+  <div style="position: relative; width: 686px; height: 220px; display: inline-block; overflow: hidden;">
+    
+    <!-- Capa 1 (Fondo): Sea.gif -->
+    <img src="Sea.gif" 
+         alt="Sea GIF" 
+         style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1;">
+    
+    <!-- Capa 2 (Encima): Vampyr.gif con transparencia o modo de fusión -->
     <img src="Vampyr.gif" 
          alt="Vampyr GIF" 
-         style="width: 160px; height: 160px; object-fit: cover; display: inline-block; filter: brightness(0.7) contrast(1.25);">
+         style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2; opacity: 0.55;">
+       
   </div>
-</div>
-        <!-- Segundo GIF (Sea) justo debajo -->
-<div style="text-align: center; margin-top: 20px;">
-  <img src="Sea.gif" 
-       alt="Sea GIF" 
-       style="width: 220px; height: 160px; object-fit: cover; display: inline-block;">
+
 </div>
     </main>
   </div>
