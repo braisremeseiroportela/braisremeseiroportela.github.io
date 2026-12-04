@@ -22,7 +22,7 @@ jobs:
         with:
           base-url-path: https://braisremeseiroportela.github.io
           drop-html-extension: false
-          exclude-pattern: "google54b74ae40b43dfb3.html"
+          exclude-pattern: ".*google54b74ae40b43dfb3\\.html$"
 
       - name: Guardar cambios en el repositorio
         run: |
