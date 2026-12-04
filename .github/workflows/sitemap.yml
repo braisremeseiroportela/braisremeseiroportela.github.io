@@ -22,7 +22,21 @@ jobs:
         with:
           base-url-path: https://braisremeseiroportela.github.io
           drop-html-extension: false
-          exclude-pattern: ".*google54b74ae40b43dfb3\\.html$"
+
+      - name: Eliminar archivo de verificación de Google del sitemap
+        run: |
+          python3 -c '
+          import xml.etree.ElementTree as ET
+          ET.register_namespace("", "http://sitemaps.org")
+          tree = ET.parse("sitemap.xml")
+          root = tree.getroot()
+          ns = {"s": "http://sitemaps.org"}
+          for url in list(root.findall("s:url", ns)):
+              loc = url.find("s:loc", ns)
+              if loc is not None and "google54b74ae40b43dfb3.html" in loc.text:
+                  root.remove(url)
+          tree.write("sitemap.xml", encoding="UTF-8", xml_declaration=True)
+          '
 
       - name: Guardar cambios en el repositorio
         run: |
