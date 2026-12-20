@@ -1,4 +1,4 @@
-<meta property="og:url" content="https://braisremeseiroportela.github.io/"><!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
@@ -16,7 +16,8 @@
   <!-- Android / Chrome -->
   <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
   <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
-    <title>Brais Remeseiro Portela — Portafolio</title>
+
+  <title>Brais Remeseiro Portela — Portafolio</title>
   <meta property="og:site_name" content="Brais Remeseiro Portela">
   <meta property="og:title" content="Brais Remeseiro Portela — Portafolio">
   <meta property="og:type" content="website">
@@ -31,9 +32,9 @@
   }
   </script>
 
-    <style>
+  <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
- body {
+    body {
       background-color: #1c1c1c;
       background-image: url('Background.png');
       background-size: cover;
@@ -59,7 +60,7 @@
       max-width: 1400px; margin: 0 auto; padding: 45px 40px;
     }
     aside.sidebar { width: 260px; flex-shrink: 0; margin-right: 30px; }
-       .profile-block {
+    .profile-block {
       width: 100%; height: 315px; display: flex; flex-direction: column;
       align-items: flex-start; justify-content: flex-start; padding-top: 130px; text-align: left;
     }
@@ -156,17 +157,16 @@
     </svg>
   </button>
 
-     <main class="content">
-      <div class="artwork-container">
-        <img src="Portada.jpg" alt="Brais R. P. - Portada">
+  <div class="layout" id="mainLayout">
+    <aside class="sidebar" id="sidebar">
+      <div class="profile-block">
+        <img src="Profile.jpg" alt="Brais R. P." class="profile-pic">
+        <h1 class="site-title" style="text-transform: none;">Brais R. P.</h1>
       </div>
-    </main>
-  </div>
 
-  <script>
       <nav class="main-menu" id="mainMenu">
         <ul>
-          <li><a href="index.html" class="active">Portada</a></li>
+          <li><a href="/" class="active">Portada</a></li>
           <li><a href="camisetas.html">I. Camisetas</a></li>
           <li><a href="cd-lp-cintas.html">II. CD, LP y cintas</a></li>
           <li><a href="collages.html">III. Collages</a></li>
@@ -175,13 +175,12 @@
           <li><a href="fotografia.html">VI. Fotografía</a></li>
           <li><a href="posteres.html">VII. Pósteres</a></li>
           <li><a href="series.html">VIII. Series</a></li>
-           <li>
+          <li>
             <a href="https://vimeo.com/253086363" target="_blank" rel="noopener" title="Vimeo">
               <img src="Iconos/Vimeo.svg" alt="Vimeo" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
             </a>
           </li>
         </ul>
-
 
         <!-- GIF de Vampyr con exactamente las mismas medidas que Profile.jpg -->
         <div style="margin-top: 28px;">
@@ -193,15 +192,12 @@
       </nav>
     </aside>
 
-
-
-
     <main class="content">
       <div class="artwork-container">
         <img src="Portada.jpg" alt="Brais R. P. - Portada">
       </div>
     </main>
-
+  </div>
 
   <script>
     const menuToggle = document.getElementById('menuToggle');
