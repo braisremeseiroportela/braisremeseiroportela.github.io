@@ -23,9 +23,9 @@ jobs:
           base-url-path: https://braisremeseiroportela.github.io
           drop-html-extension: false
 
-      - name: Eliminar archivo de verificación de Google del sitemap
+      - name: Limpiar URLs del sitemap
         run: |
-          perl -0777 -i -pe 's/\s*<url>\s*<loc>[^<]*google54b74ae40b43dfb3\.html<\/loc>.*?<\/url>//gs' sitemap.xml
+          perl -0777 -i -pe 's/\s*<url>\s*<loc>[^<]*google54b74ae40b43dfb3\.html<\/loc>.*?<\/url>//gs; s|<loc>https://braisremeseiroportela\.github\.io/index\.html</loc>|<loc>https://github.io</loc>|g' sitemap.xml
 
       - name: Guardar cambios en el repositorio
         run: |
