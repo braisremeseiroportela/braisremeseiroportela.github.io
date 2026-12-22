@@ -1,4 +1,4 @@
-name: Generar Sitemap
+name: Generar Sitemap y Publicar
 
 on:
   push:
@@ -6,20 +6,21 @@ on:
       - main
 
 permissions:
-  contents: write
+  contents: read
+  pages: write
+  id-token: write
 
 jobs:
-  sitemap_job:
+  build-and-deploy:
     runs-on: ubuntu-latest
-    name: Actualizar sitemap.xml
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
-        with:
-          token: ${{ secrets.PAT_TOKEN }}
 
       - name: Generar Sitemap
-        id: sitemap
         uses: cicirello/generate-sitemap@v1
         with:
           base-url-path: https://braisremeseiroportela.github.io
@@ -28,9 +29,11 @@ jobs:
           exclude-urls: |
             /google54b74ae40b43dfb3.html
 
-      - name: Guardar cambios en el repositorio
-        run: |
-          git config --global user.name 'github-actions[bot]'
-          git config --global user.email 'github-actions[bot]@https://github.com'
-          git add sitemap.xml
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Actualizar sitemap.xml automáticamente" && git push)
+      - name: Preparar archivos para Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+      - name: Publicar en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
