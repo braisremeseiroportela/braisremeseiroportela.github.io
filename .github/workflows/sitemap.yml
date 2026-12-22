@@ -15,16 +15,18 @@ jobs:
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.PAT_TOKEN }}
 
       - name: Generar Sitemap
         id: sitemap
         uses: cicirello/generate-sitemap@v1
         with:
-          base-url-path: https://github.io
+          base-url-path: https://braisremeseiroportela.github.io
           drop-html-extension: false
           drop-index-html: true
           exclude-urls: |
-            google54b74ae40b43dfb3.html
+            /google54b74ae40b43dfb3.html
 
       - name: Guardar cambios en el repositorio
         run: |
