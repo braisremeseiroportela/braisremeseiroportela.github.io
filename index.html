@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portafolio de trabajos visuales de Brais R. P.">
+  <meta name="description" content="Portafolio oficial y archivo gráfico de Brais Remeseiro Portela (Brais R. P.): diseño de portadas para CD, LP y cintas, collages, fanzines, flyers, fotografía y pósteres.">
 
   <link rel="canonical" href="https://braisremeseiroportela.github.io/" />
 
@@ -20,15 +20,32 @@
   <title>Brais Remeseiro Portela — Portafolio</title>
   <meta property="og:site_name" content="Brais Remeseiro Portela">
   <meta property="og:title" content="Brais Remeseiro Portela — Portafolio">
+  <meta property="og:description" content="Portafolio oficial y archivo gráfico de Brais Remeseiro Portela: diseño de portadas, collages, fanzines, flyers y fotografía.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://braisremeseiroportela.github.io/">
-
+  
+  <!-- Datos estructurados reforzados con entidad Person + WebSite -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Brais Remeseiro Portela",
-    "url": "https://braisremeseiroportela.github.io/"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Brais Remeseiro Portela",
+        "alternateName": ["Brais R. P.", "Brais Remeseiro Portela Portafolio"],
+        "url": "https://braisremeseiroportela.github.io/"
+      },
+      {
+        "@type": "Person",
+        "name": "Brais Remeseiro Portela",
+        "alternateName": "Brais R. P.",
+        "url": "https://braisremeseiroportela.github.io/",
+        "image": "https://github.io",
+        "sameAs": [
+          "https://vimeo.com/253086363"
+        ]
+      }
+    ]
   }
   </script>
 
@@ -61,18 +78,21 @@
     }
     aside.sidebar { width: 260px; flex-shrink: 0; margin-right: 30px; }
     .profile-block {
-      width: 100%; height: 315px; display: flex; flex-direction: column;
-      align-items: flex-start; justify-content: flex-start; padding-top: 130px; text-align: left;
+      width: 100%; min-height: 315px; display: flex; flex-direction: column;
+      align-items: flex-start; justify-content: flex-start; padding-top: 120px; text-align: left;
     }
     .profile-pic {
       width: 108px; height: 108px; border-radius: 50%; object-fit: cover;
-      margin: 0 0 22px 0; display: block; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+      margin: 0 0 18px 0; display: block; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
     }
     .site-title {
-      font-size: 1.15rem; font-weight: normal; letter-spacing: 0.14em;
-      text-transform: uppercase; color: #cccccc; margin: 0;
+      font-size: 1.05rem; font-weight: normal; letter-spacing: 0.08em;
+      color: #cccccc; margin: 0; line-height: 1.3;
     }
-    nav.main-menu { margin-top: 38px; }
+    .site-subtitle {
+      font-size: 0.82rem; color: #7a7a7a; margin-top: 6px; line-height: 1.4;
+    }
+    nav.main-menu { margin-top: 34px; }
     nav.main-menu ul { list-style: none; }
     nav.main-menu li { margin-bottom: 18px; }
     nav.main-menu li:last-child { margin-bottom: 0; }
@@ -121,11 +141,15 @@
       body.sidebar-open aside.sidebar { opacity: 1; visibility: visible; }
       .layout { padding: 70px 16px 30px 16px; }
       .profile-block {
-        height: auto; padding-top: 0; align-items: flex-start; text-align: left; margin-bottom: 40px;
+        min-height: auto; padding-top: 0; align-items: flex-start; text-align: left; margin-bottom: 34px;
       }
-      .profile-pic { width: 80px; height: 80px; margin: 0 0 18px 0; }
+      .profile-pic { width: 80px; height: 80px; margin: 0 0 16px 0; }
       .site-title {
-        font-size: 0.92rem; letter-spacing: 0.14em; color: #e8e8e8;
+        font-size: 0.92rem; letter-spacing: 0.08em; color: #e8e8e8;
+        text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+      }
+      .site-subtitle {
+        font-size: 0.78rem; color: #9a9a9a;
         text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
       }
       nav.main-menu { margin-top: 0; }
@@ -160,8 +184,9 @@
   <div class="layout" id="mainLayout">
     <aside class="sidebar" id="sidebar">
       <div class="profile-block">
-        <img src="Profile.jpg" alt="Brais R. P." class="profile-pic">
-        <h1 class="site-title" style="text-transform: none;">Brais R. P.</h1>
+        <img src="Profile.jpg" alt="Brais Remeseiro Portela" class="profile-pic">
+        <h1 class="site-title">Brais Remeseiro Portela</h1>
+        <p class="site-subtitle">Portafolio y archivo gráfico: collages, fanzines, portadas y fotografía.</p>
       </div>
 
       <nav class="main-menu" id="mainMenu">
@@ -177,7 +202,7 @@
           <li><a href="series.html">VIII. Series</a></li>
           <li>
             <a href="https://vimeo.com/253086363" target="_blank" rel="noopener" title="Vimeo">
-              <img src="Iconos/Vimeo.svg" alt="Vimeo" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
+              <img src="Iconos/Vimeo.svg" alt="Vimeo de Brais Remeseiro Portela" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
             </a>
           </li>
         </ul>
@@ -185,7 +210,7 @@
         <!-- GIF de Vampyr con exactamente las mismas medidas que Profile.jpg -->
         <div style="margin-top: 28px;">
           <img src="Vampyr.gif" 
-               alt="Vampyr GIF" 
+               alt="Vampyr GIF - Brais Remeseiro Portela" 
                class="profile-pic"
                style="margin: 0; filter: contrast(0.75) brightness(0.8);">
         </div>
@@ -194,7 +219,7 @@
 
     <main class="content">
       <div class="artwork-container">
-        <img src="Portada.jpg" alt="Brais R. P. - Portada">
+        <img src="Portada.jpg" alt="Brais Remeseiro Portela - Portada">
       </div>
     </main>
   </div>
@@ -217,26 +242,24 @@
     });
 
     function highlightTouchLink(e) {
-      if (e.touches && e.touches.length > 0) {
-        const touch = e.touches[0];
-        const target = document.elementFromPoint(touch.clientX, touch.clientY);
-        menuLinks.forEach(function(link) {
-          link.classList.remove('touch-hover');
-        });
-        if (target && target.closest('#mainMenu a')) {
-          target.closest('#mainMenu a').classList.add('touch-hover');
-        }
-      }
-    }
-
-    sidebar.addEventListener('touchstart', highlightTouchLink, { passive: true });
-    sidebar.addEventListener('touchmove', highlightTouchLink, { passive: true });
-    sidebar.addEventListener('touchend', function() {
-      menuLinks.forEach(function(link) {
-        link.classList.remove('touch-hover');
-      });
-    });
-  </script>
-
+if (e.touches && e.touches.length > 0) {
+const touch = e.touches[0];
+const target = document.elementFromPoint(touch.clientX, touch.clientY);
+menuLinks.forEach(function(link) {
+link.classList.remove('touch-hover');
+});
+if (target && target.closest('#mainMenu a')) {
+target.closest('#mainMenu a').classList.add('touch-hover');
+}
+}
+}
+sidebar.addEventListener('touchstart', highlightTouchLink, { passive: true });
+sidebar.addEventListener('touchmove', highlightTouchLink, { passive: true });
+sidebar.addEventListener('touchend', function() {
+menuLinks.forEach(function(link) {
+link.classList.remove('touch-hover');
+});
+});
+</script>
 </body>
 </html>
