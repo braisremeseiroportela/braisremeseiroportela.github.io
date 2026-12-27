@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portafolio de trabajos visuales de Brais R. P.">
+  <meta name="description" content="Portafolio oficial y archivo gráfico de Brais Remeseiro Portela (Brais R. P.): diseño de portadas para CD, LP y cintas, collages, fanzines, flyers, fotografía y pósteres.">
 
-  <link rel="canonical" href="https://braisremeseiroportela.github.io/" />
+  <link rel="canonical" href="https://github.io" />
 
   <!-- Navegadores de escritorio -->
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -20,15 +20,32 @@
   <title>Brais Remeseiro Portela — Portafolio</title>
   <meta property="og:site_name" content="Brais Remeseiro Portela">
   <meta property="og:title" content="Brais Remeseiro Portela — Portafolio">
+  <meta property="og:description" content="Portafolio oficial y archivo gráfico de Brais Remeseiro Portela: diseño de portadas, collages, fanzines, flyers y fotografía.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://braisremeseiroportela.github.io/">
+  <meta property="og:url" content="https://github.io">
 
+  <!-- Datos estructurados reforzados con entidad Person + WebSite -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Brais Remeseiro Portela",
-    "url": "https://braisremeseiroportela.github.io/"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Brais Remeseiro Portela",
+        "alternateName": ["Brais R. P.", "Brais Remeseiro Portela Portafolio"],
+        "url": "https://github.io"
+      },
+      {
+        "@type": "Person",
+        "name": "Brais Remeseiro Portela",
+        "alternateName": "Brais R. P.",
+        "url": "https://github.io",
+        "image": "https://github.io",
+        "sameAs": [
+          "https://vimeo.com"
+        ]
+      }
+    ]
   }
   </script>
 
@@ -72,6 +89,7 @@
       font-size: 1.15rem; font-weight: normal; letter-spacing: 0.14em;
       text-transform: uppercase; color: #cccccc; margin: 0;
     }
+    .site-title a { color: inherit; text-decoration: none; }
     nav.main-menu { margin-top: 38px; }
     nav.main-menu ul { list-style: none; }
     nav.main-menu li { margin-bottom: 18px; }
@@ -176,7 +194,7 @@
           <li><a href="posteres.html">VII. Pósteres</a></li>
           <li><a href="series.html">VIII. Series</a></li>
           <li>
-            <a href="https://vimeo.com/253086363" target="_blank" rel="noopener" title="Vimeo">
+            <a href="https://vimeo.com" target="_blank" rel="noopener" title="Vimeo">
               <img src="Iconos/Vimeo.svg" alt="Vimeo" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
             </a>
           </li>
@@ -224,19 +242,18 @@
           link.classList.remove('touch-hover');
         });
         if (target && target.closest('#mainMenu a')) {
-          target.closest('#mainMenu a').classList.add('touch-hover');
-        }
-      }
-    }
+arget.closest('#mainMenu a').classList.add('touch-hover');
+}
+}
+}
+sidebar.addEventListener('touchstart', highlightTouchLink, { passive: true });
+sidebar.addEventListener('touchmove', highlightTouchLink, { passive: true });
+sidebar.addEventListener('touchend', function() {
+menuLinks.forEach(function(link) {
+link.classList.remove('touch-hover');
+});
+});
 
-    sidebar.addEventListener('touchstart', highlightTouchLink, { passive: true });
-    sidebar.addEventListener('touchmove', highlightTouchLink, { passive: true });
-    sidebar.addEventListener('touchend', function() {
-      menuLinks.forEach(function(link) {
-        link.classList.remove('touch-hover');
-      });
-    });
   </script>
-
 </body>
 </html>
