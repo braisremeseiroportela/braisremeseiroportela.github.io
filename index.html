@@ -175,7 +175,7 @@
     </svg>
   </button>
 
-  <div class="layout" id="mainLayout">
+    <div class="layout" id="mainLayout">
     <aside class="sidebar" id="sidebar">
       <div class="profile-block">
         <img src="Profile.jpg" alt="Brais R. P." class="profile-pic">
@@ -194,7 +194,7 @@
           <li><a href="posteres.html">VII. Pósteres</a></li>
           <li><a href="series.html">VIII. Series</a></li>
           <li>
-            <a href="https://vimeo.com" t="_blank" rel="noopener" title="Vimeo">
+            <a href="https://vimeo.com" target="_blank" rel="noopener" title="Vimeo">
               <img src="Iconos/Vimeo.svg" alt="Vimeo" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
             </a>
           </li>
@@ -229,7 +229,7 @@
     });
 
     sidebar.addEventListener('click', function(e) {
-      if (e.t === sidebar) {
+      if (e.target === sidebar) {
         document.body.classList.remove('sidebar-open');
       }
     });
@@ -237,23 +237,24 @@
     function highlightTouchLink(e) {
       if (e.touches && e.touches.length > 0) {
         const touch = e.touches[0];
-        const t = document.elementFromPoint(touch.clientX, touch.clientY);
+        const target = document.elementFromPoint(touch.clientX, touch.clientY);
         menuLinks.forEach(function(link) {
           link.classList.remove('touch-hover');
         });
-        if (t && t.closest('#mainMenu a')) {
-target.closest('#mainMenu a').classList.add('touch-hover');
-}
-}
-}
-sidebar.addEventListener('touchstart', highlightTouchLink, { passive: true });
-sidebar.addEventListener('touchmove', highlightTouchLink, { passive: true });
-sidebar.addEventListener('touchend', function() {
-menuLinks.forEach(function(link) {
-link.classList.remove('touch-hover');
-});
-});
+        if (target && target.closest('#mainMenu a')) {
+          target.closest('#mainMenu a').classList.add('touch-hover');
+        }
+      }
+    }
 
+    sidebar.addEventListener('touchstart', highlightTouchLink, { passive: true });
+    sidebar.addEventListener('touchmove', highlightTouchLink, { passive: true });
+    sidebar.addEventListener('touchend', function() {
+      menuLinks.forEach(function(link) {
+        link.classList.remove('touch-hover');
+      });
+    });
   </script>
 </body>
 </html>
+
