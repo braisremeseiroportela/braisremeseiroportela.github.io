@@ -25,7 +25,7 @@ jobs:
       - name: Generar Sitemap
         uses: cicirello/generate-sitemap@v1
         with:
-          base-url-path: https://github.io
+          base-url-path: https://braisremeseiroportela.github.io
           drop-html-extension: false
           drop-index-html: true
           exclude-urls: |
