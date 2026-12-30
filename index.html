@@ -109,17 +109,24 @@
     }
     nav.main-menu a:hover, nav.main-menu a.active, nav.main-menu a.touch-hover { color: #ffffff; }
 
-    /* Iconos sociales: se iluminan en blanco al pasar el ratón */
+        /* Iconos sociales: se iluminan en blanco al pasar el ratón */
     .social-links { margin-top: 38px; }
-    .social-links a { display: inline-block; opacity: 0.75; transition: opacity 0.15s ease; }
-    .social-links a:hover { opacity: 1; }
+    .social-links a { 
+      display: inline-block; 
+      opacity: 0.55; 
+      transition: opacity 0.15s ease, filter 0.15s ease; 
+    }
+    .social-links a:hover, 
+    .social-links a:active { 
+      opacity: 1 !important; 
+      filter: brightness(0) invert(1) !important;
+    }
     .social-links img { 
-      width: 30px; height: 30px; display: block; 
-      transition: filter 0.15s ease; 
+      width: 30px; 
+      height: 30px; 
+      display: block; 
     }
-    .social-links a:hover img, .social-links a:active img { 
-      filter: brightness(0) invert(1); 
-    }
+
 
     /* Contenedor de portada */
     main.content {
@@ -179,8 +186,6 @@
       main.content { width: 100%; max-width: 100%; padding-top: 10px; }
     }
   </style>
-
-
 </head>
 <body>
 
