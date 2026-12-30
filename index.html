@@ -53,7 +53,7 @@
 
 
 
-  <style>
+ <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       background-color: #1c1c1c;
@@ -68,14 +68,6 @@
       position: relative;
       overflow-x: hidden;
     }
-    .icono-social {
-  transition: filter 0.3s ease, transform 0.3s ease; /* Transición suave */
-}
-
-.icono-social:hover {
-  /* Convierte el icono gris oscuro a blanco puro */
-  filter: brightness(0) invert(1);
-}
 
     .top-banner {
       position: absolute; top: 0; left: 0; width: 100%; height: 360px;
@@ -111,10 +103,18 @@
       text-decoration: none; color: #8c8c8c; font-size: 1.3rem; transition: color 0.15s ease;
     }
     nav.main-menu a:hover, nav.main-menu a.active, nav.main-menu a.touch-hover { color: #ffffff; }
+    
+    /* Iconos sociales */
     .social-links { margin-top: 38px; }
-    .social-links a { display: inline-block; opacity: 0.75; transition: opacity 0.2s ease; }
+    .social-links a { display: inline-block; opacity: 0.75; transition: opacity 0.15s ease; }
     .social-links a:hover { opacity: 1; }
-    .social-links img { width: 30px; height: 30px; display: block; }
+    .social-links img { 
+      width: 30px; height: 30px; display: block; 
+      transition: filter 0.15s ease; 
+    }
+    .social-links a:hover img { 
+      filter: brightness(0) invert(1); 
+    }
 
     /* Contenedor de portada */
     main.content {
