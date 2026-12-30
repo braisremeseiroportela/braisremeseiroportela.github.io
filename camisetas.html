@@ -42,11 +42,25 @@
       width: 108px; height: 108px; border-radius: 50%; object-fit: cover;
       margin: 0 0 22px 0; display: block; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
     }
-    .site-title {
-      font-size: 1.15rem; font-weight: normal; letter-spacing: 0.14em;
-      text-transform: uppercase; color: #cccccc; margin: 0;
+       .site-title {
+      font-size: 1.3rem;
+      font-weight: normal;
+      letter-spacing: normal;
+      text-transform: none;
+      color: #8c8c8c;
+      margin: 0;
     }
-    .site-title a { color: inherit; text-decoration: none; }
+    .site-title a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+    .site-title a:hover,
+    .site-title a:active {
+      color: #ffffff;
+      text-decoration: line-through;
+    }
+
     nav.main-menu { margin-top: 38px; }
     nav.main-menu ul { list-style: none; }
     nav.main-menu li { margin-bottom: 18px; }
@@ -208,10 +222,13 @@
         height: auto; padding-top: 0; align-items: flex-start; text-align: left; margin-bottom: 40px;
       }
       .profile-pic { width: 80px; height: 80px; margin: 0 0 18px 0; }
-      .site-title {
-        font-size: 0.92rem; letter-spacing: 0.14em; color: #e8e8e8;
+           .site-title {
+        font-size: 1.08rem;
+        letter-spacing: normal;
+        color: #cccccc;
         text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
       }
+
       nav.main-menu { margin-top: 0; }
       nav.main-menu li { margin-bottom: 16px; }
       nav.main-menu a {
@@ -251,7 +268,10 @@
               <aside class="sidebar" id="sidebar">
       <div class="profile-block">
         <img src="Profile.jpg" alt="Brais R. P." class="profile-pic">
-        <h1 class="site-title" style="text-transform: none;">Brais R. P.</h1>
+                <h1 class="site-title">
+          <a href="https://github.io">Brais R. P.</a>
+        </h1>
+
       </div>
 
       <nav class="main-menu" id="mainMenu">
