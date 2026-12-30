@@ -109,9 +109,10 @@
     }
 
     /* Contenedor de portada y ventana de cada sección */
-    main.content {
-      flex: 1; display: flex; flex-direction: column; align-items: center; padding-top: 55px;
+       main.content {
+      flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; padding-top: 55px;
     }
+
     .artwork-container { width: 100%; max-width: 780px; }
     .artwork-container img {
       width: 100%; height: auto; display: block; margin-bottom: 40px;
@@ -239,8 +240,8 @@
       }
       nav.main-menu a:hover, nav.main-menu a:active, nav.main-menu a:focus,
       nav.main-menu a.active, nav.main-menu a.touch-hover { color: #ffffff; }
-      main.content { padding-top: 10px; }
-      .post-box { padding: 32px 22px 50px 22px; }
+    main.content { width: 100%; max-width: 100%; padding-top: 10px; }
+      .post-box { width: 100%; max-width: 100%; padding: 32px 22px 50px 22px; }
       .section-roman-title { margin-bottom: 32px; }
       .artwork-entry { margin-bottom: 28px; }
       .artwork-caption { margin-bottom: 28px; }
@@ -285,14 +286,15 @@
           <li><a href="fotografia.html">VI. Fotografía</a></li>
           <li><a href="posteres.html">VII. Pósteres</a></li>
           <li><a href="series.html">VIII. Series</a></li>
-          <li style="display: flex; align-items: center; gap: 16px;">
+                 <li style="display: flex; align-items: center; gap: 16px;">
             <a href="https://linktr.ee/brais.rp" target="_blank" rel="noopener" title="Linktree">
-              <img src="Iconos/Linktree.svg" alt="Linktree" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
+              <img src="Iconos/Linktree.svg" alt="Linktree">
             </a>
             <a href="https://vimeo.com/braisremeseiroportela/addictedtosatan" target="_blank" rel="noopener" title="Vimeo">
-              <img src="Iconos/Vimeo.svg" alt="Vimeo" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
+              <img src="Iconos/Vimeo.svg" alt="Vimeo">
             </a>
           </li>
+
         </ul>
 
         <!-- GIF de Vampyr con exactamente las mismas medidas que Profile.jpg -->
