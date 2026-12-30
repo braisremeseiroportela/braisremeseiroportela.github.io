@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Diseños de camisetas e ilustraciones realizadas por Brais R. P. para bandas.">
-<title>I. Camisetas — Brais Remeseiro Portela</title>
-   <link rel="canonical" href="https://braisremeseiroportela.github.io/camisetas.html" />
+  <title>I. Camisetas — Brais Remeseiro Portela</title>
+  <link rel="canonical" href="https://braisremeseiroportela.github.io/camisetas.html" />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
+    body {
       background-color: #1c1c1c;
       background-image: url('Background.png');
       background-size: cover;
@@ -34,7 +34,7 @@
       max-width: 1400px; margin: 0 auto; padding: 45px 40px;
     }
     aside.sidebar { width: 260px; flex-shrink: 0; margin-right: 30px; }
-        .profile-block {
+    .profile-block {
       width: 100%; height: 315px; display: flex; flex-direction: column;
       align-items: flex-start; justify-content: flex-start; padding-top: 130px; text-align: left;
     }
@@ -55,10 +55,21 @@
       text-decoration: none; color: #8c8c8c; font-size: 1.3rem; transition: color 0.15s ease;
     }
     nav.main-menu a:hover, nav.main-menu a.active, nav.main-menu a.touch-hover { color: #ffffff; }
-    .social-links { margin-top: 38px; }
-    .social-links a { display: inline-block; opacity: 0.75; transition: opacity 0.2s ease; }
-    .social-links a:hover { opacity: 1; }
-    .social-links img { width: 30px; height: 30px; display: block; }
+
+    /* Iconos sociales (Linktree y Vimeo) dentro del menú */
+    nav.main-menu a img {
+      width: 25px;
+      height: 25px;
+      display: block;
+      opacity: 0.55;
+      transition: opacity 0.15s ease, filter 0.15s ease;
+    }
+    nav.main-menu a:hover img,
+    nav.main-menu a:active img,
+    nav.main-menu a.touch-hover img {
+      opacity: 1 !important;
+      filter: brightness(0) invert(1) !important;
+    }
 
     /* Contenedor de portada y ventana de cada sección */
     main.content {
@@ -188,8 +199,6 @@
       }
       nav.main-menu a:hover, nav.main-menu a:active, nav.main-menu a:focus,
       nav.main-menu a.active, nav.main-menu a.touch-hover { color: #ffffff; }
-      .social-links { margin-top: 32px; text-align: left; }
-      .social-links img { width: 24px; height: 24px; }
       main.content { padding-top: 10px; }
       .post-box { padding: 32px 22px 50px 22px; }
       .section-roman-title { margin-bottom: 32px; }
@@ -215,7 +224,7 @@
   </button>
 
   <div class="layout" id="mainLayout">
-              <aside class="sidebar" id="sidebar">
+    <aside class="sidebar" id="sidebar">
       <div class="profile-block">
         <img src="Profile.jpg" alt="Brais R. P." class="profile-pic">
         <h1 class="site-title" style="text-transform: none;">Brais R. P.</h1>
@@ -234,10 +243,10 @@
           <li><a href="series.html">VIII. Series</a></li>
           <li style="display: flex; align-items: center; gap: 16px;">
             <a href="https://linktr.ee/brais.rp" target="_blank" rel="noopener" title="Linktree">
-              <img src="Iconos/Linktree.svg" alt="Linktree" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
+              <img src="Iconos/Linktree.svg" alt="Linktree">
             </a>
             <a href="https://vimeo.com/braisremeseiroportela/addictedtosatan" target="_blank" rel="noopener" title="Vimeo">
-              <img src="Iconos/Vimeo.svg" alt="Vimeo" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
+              <img src="Iconos/Vimeo.svg" alt="Vimeo">
             </a>
           </li>
         </ul>
@@ -252,9 +261,6 @@
       </nav>
     </aside>
 
-
-
-
     <main class="content">
       <div class="post-box">
         <h2 class="section-roman-title">I.</h2>
@@ -262,62 +268,40 @@
         <div class="artwork-entry">
           <p class="artwork-caption">Camiseta para la banda <a href="https://metal-archives.com" target="_blank" rel="noopener">Bodybag</a> (2016).</p>
           <div class="artwork-images">
-            <a href="01/01.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="01/01.jpg" alt="Camiseta para la banda Bodybag (2016)" loading="lazy">
-            </a>
-          </div>
-        </div>
-
-        <div class="artwork-entry">
-          <p class="artwork-caption">Camiseta para la banda Ars Magna Umbrae (2017).</p>
-          <div class="artwork-images">
-            <a href="01/02.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="01/02.jpg" alt="Camiseta para la banda Ars Magna Umbrae (2017)" loading="lazy">
-            </a>
-          </div>
-        </div>
-
-      </div>
-    </main>
-  </div>
-
- <script>
-    const menuToggle = document.getElementById('menuToggle');
-    const sidebar = document.getElementById('sidebar');
-    const menuLinks = document.querySelectorAll('#mainMenu a');
-
-    menuToggle.addEventListener('click', function(e) {
-      e.preventDefault();
-      e.stopPropagation();
-      document.body.classList.toggle('sidebar-open');
-    });
-
-    sidebar.addEventListener('click', function(e) {
-      if (e.target === sidebar) {
-        document.body.classList.remove('sidebar-open');
-      }
-    });
-
-    function highlightTouchLink(e) {
-      if (e.touches && e.touches.length > 0) {
-        const touch = e.touches[0];
-        const target = document.elementFromPoint(touch.clientX, touch.clientY);
-        menuLinks.forEach(function(link) {
-          link.classList.remove('touch-hover');
-        });
-        if (target && target.closest('#mainMenu a')) {
-          target.closest('#mainMenu a').classList.add('touch-hover');
-        }
-      }
-    }
-
-    sidebar.addEventListener('touchstart', highlightTouchLink, { passive: true });
-    sidebar.addEventListener('touchmove', highlightTouchLink, { passive: true });
-    sidebar.addEventListener('touchend', function() {
-      menuLinks.forEach(function(link) {
-        link.classList.remove('touch-hover');
-      });
-    });
+Usa el código con precaución.
+Camiseta para la banda Ars Magna Umbrae (2017).
+const menuToggle = document.getElementById('menuToggle');
+const sidebar = document.getElementById('sidebar');
+const menuLinks = document.querySelectorAll('#mainMenu a');
+menuToggle.addEventListener('click', function(e) {
+e.preventDefault();
+e.stopPropagation();
+document.body.classList.toggle('sidebar-open');
+});
+sidebar.addEventListener('click', function(e) {
+if (e.target === sidebar) {
+document.body.classList.remove('sidebar-open');
+}
+});
+function highlightTouchLink(e) {
+if (e.touches && e.touches.length > 0) {
+const touch = e.touches[0];
+const target = document.elementFromPoint(touch.clientX, touch.clientY);
+menuLinks.forEach(function(link) {
+link.classList.remove('touch-hover');
+});
+if (target && target.closest('#mainMenu a')) {
+target.closest('#mainMenu a').classList.add('touch-hover');
+}
+}
+}
+sidebar.addEventListener('touchstart', highlightTouchLink, { passive: true });
+sidebar.addEventListener('touchmove', highlightTouchLink, { passive: true });
+sidebar.addEventListener('touchend', function() {
+menuLinks.forEach(function(link) {
+link.classList.remove('touch-hover');
+});
+});
   </script>
 </body>
 </html>
