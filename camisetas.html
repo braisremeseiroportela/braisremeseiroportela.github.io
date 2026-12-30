@@ -70,6 +70,29 @@
       opacity: 1 !important;
       filter: brightness(0) invert(1) !important;
     }
+    /* Botón flecha Arriba al final de la galería */
+    .back-to-top-wrap {
+      margin-top: 55px;
+      text-align: center;
+    }
+    .back-to-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: transparent;
+      border: none;
+      color: #8c8c8c;
+      font-family: inherit;
+      font-size: 1.05rem;
+      cursor: pointer;
+      padding: 6px 12px;
+      transition: color 0.15s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .back-to-top:hover,
+    .back-to-top:active {
+      color: #ffffff;
+    }
 
     /* Contenedor de portada y ventana de cada sección */
     main.content {
@@ -287,10 +310,15 @@
           </div>
         </div>
 
+        <div class="back-to-top-wrap">
+          <button type="button" class="back-to-top" onclick="window.scrollTo({ top: 0, behavior: 'smooth' });" aria-label="Subir al comienzo de la página">
+            &#8593; Arriba
+          </button>
+        </div>
+
       </div>
     </main>
   </div>
-
  <script>
     const menuToggle = document.getElementById('menuToggle');
     const sidebar = document.getElementById('sidebar');
