@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Diseño gráfico, maquetación y arte para ediciones en CD, LP y casete realizados por Brais R. P.">
-<title>II. CD, LP y cintas — Brais Remeseiro Portela</title>
-   <link rel="canonical" href="https://braisremeseiroportela.github.io/cd-lp-cintas.html" />
+  <title>II. CD, LP y cintas — Brais Remeseiro Portela</title>
+  <link rel="canonical" href="https://github.io" />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -55,10 +55,45 @@
       text-decoration: none; color: #8c8c8c; font-size: 1.3rem; transition: color 0.15s ease;
     }
     nav.main-menu a:hover, nav.main-menu a.active, nav.main-menu a.touch-hover { color: #ffffff; }
-    .social-links { margin-top: 38px; }
-    .social-links a { display: inline-block; opacity: 0.75; transition: opacity 0.2s ease; }
-    .social-links a:hover { opacity: 1; }
-    .social-links img { width: 30px; height: 30px; display: block; }
+
+    /* Iconos sociales (Linktree y Vimeo) dentro del menú */
+    nav.main-menu a img {
+      width: 25px;
+      height: 25px;
+      display: block;
+      opacity: 0.55;
+      transition: opacity 0.15s ease, filter 0.15s ease;
+    }
+    nav.main-menu a:hover img,
+    nav.main-menu a:active img,
+    nav.main-menu a.touch-hover img {
+      opacity: 1 !important;
+      filter: brightness(0) invert(1) !important;
+    }
+
+    /* Botón flecha Arriba al final de la galería */
+    .back-to-top-wrap {
+      margin-top: 55px;
+      text-align: center;
+    }
+    .back-to-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: transparent;
+      border: none;
+      color: #8c8c8c;
+      font-family: inherit;
+      font-size: 1.05rem;
+      cursor: pointer;
+      padding: 6px 12px;
+      transition: color 0.15s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .back-to-top:hover,
+    .back-to-top:active {
+      color: #ffffff;
+    }
 
     /* Contenedor de portada y ventana de cada sección */
     main.content {
@@ -188,8 +223,6 @@
       }
       nav.main-menu a:hover, nav.main-menu a:active, nav.main-menu a:focus,
       nav.main-menu a.active, nav.main-menu a.touch-hover { color: #ffffff; }
-      .social-links { margin-top: 32px; text-align: left; }
-      .social-links img { width: 24px; height: 24px; }
       main.content { padding-top: 10px; }
       .post-box { padding: 32px 22px 50px 22px; }
       .section-roman-title { margin-bottom: 32px; }
@@ -215,7 +248,7 @@
   </button>
 
   <div class="layout" id="mainLayout">
-         <aside class="sidebar" id="sidebar">
+    <aside class="sidebar" id="sidebar">
       <div class="profile-block">
         <img src="Profile.jpg" alt="Brais R. P." class="profile-pic">
         <h1 class="site-title" style="text-transform: none;">Brais R. P.</h1>
@@ -233,179 +266,58 @@
           <li><a href="posteres.html">VII. Pósteres</a></li>
           <li><a href="series.html">VIII. Series</a></li>
           <li style="display: flex; align-items: center; gap: 16px;">
-            <a href="https://linktr.ee/brais.rp" target="_blank" rel="noopener" title="Linktree">
-              <img src="Iconos/Linktree.svg" alt="Linktree" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
+            <a href="https://linktr.ee" target="_blank" rel="noopener" title="Linktree">
+              <img src="Iconos/Linktree.svg" alt="Linktree">
             </a>
-            <a href="https://vimeo.com/braisremeseiroportela/addictedtosatan" target="_blank" rel="noopener" title="Vimeo">
-              <img src="Iconos/Vimeo.svg" alt="Vimeo" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
+            <a href="https://vimeo.com" target="_blank" rel="noopener" title="Vimeo">
+              <img src="Iconos/Vimeo.svg" alt="Vimeo">
             </a>
           </li>
         </ul>
 
         <!-- GIF de Vampyr con exactamente las mismas medidas que Profile.jpg -->
         <div style="margin-top: 28px;">
-          <img src="Vampyr.gif" 
-               alt="Vampyr GIF" 
-               class="profile-pic"
-               style="margin: 0; filter: contrast(0.75) brightness(0.8);">
-        </div>
-      </nav>
-    </aside>
+Usa el código con precaución.
+II.
+Alejandro Remeseiro. (2015). Works On Shortwave. [CD]. Panama City, Estados Unidos: SP Recordings.
+Niebla Funeraria/Xerión. (2020). Niebla Funeraria/Xerión. [Cassette]. Ourense, España: Nigra Mors.
+Xerión. (2020). O Nada No Caos Infinito. [Cassette]. Ourense, España: Nigra Mors.
+Ereshkigal/Xerión. (2021). Mortem/Lamento Luminescente. [LP]. Ourense, España: Nigra Mors.
+Empty. (2022). The Legacy of Misery. The Old Iberian Crypts. [Box Set]. Castellón de la Plana, España: A Fine Day to Die Records.
+↑ Arriba
 
-
-
-    <main class="content">
-      <div class="post-box">
-        <h2 class="section-roman-title">II.</h2>
-
-        <!-- ELEMENTO 1: ALEJANDRO REMESEIRO -->
-        <div class="artwork-entry">
-          <p class="artwork-caption">Alejandro Remeseiro. (2015). <i>Works On Shortwave</i>. [CD]. Panama City, Estados Unidos: SP Recordings.</p>
-          <div class="artwork-images">
-            <a href="02/01.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/01.jpg" alt="Alejandro Remeseiro - Works On Shortwave (Exterior)" loading="lazy">
-            </a>
-            <a href="02/02.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/02.jpg" alt="Alejandro Remeseiro - Works On Shortwave (Interior)" loading="lazy">
-            </a>
-            <a href="02/01.png" target="_blank" rel="noopener" class="img-link disc-format">
-              <img src="02/01.png" alt="Alejandro Remeseiro - Works On Shortwave (CD)" loading="lazy">
-            </a>
-          </div>
-        </div>
-
-        <!-- ELEMENTO 2: NIEBLA FUNERARIA / XERIÓN -->
-        <div class="artwork-entry">
-          <p class="artwork-caption">Niebla Funeraria/Xerión. (2020). <i>Niebla Funeraria/Xerión</i>. [Cassette]. Ourense, España: Nigra Mors.</p>
-          <div class="artwork-images">
-            <a href="02/04.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/04.jpg" alt="Niebla Funeraria/Xerión (Exterior)" loading="lazy">
-            </a>
-            <a href="02/05.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/05.jpg" alt="Niebla Funeraria/Xerión (Interior)" loading="lazy">
-            </a>
-            <a href="02/06.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/06.jpg" alt="Niebla Funeraria/Xerión (Cassette)" loading="lazy">
-            </a>
-          </div>
-        </div>
-        
-               <!-- ELEMENTO 3: XERIÓN - O NADA NO CAOS INFINITO -->
-        <div class="artwork-entry">
-          <p class="artwork-caption">Xerión. (2020). <i>O Nada No Caos Infinito</i>. [Cassette]. Ourense, España: Nigra Mors.</p>
-          <div class="artwork-images">
-            <a href="02/07.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/07.jpg" alt="Xerión - O Nada No Caos Infinito (Exterior)" loading="lazy">
-            </a>
-            <a href="02/08.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/08.jpg" alt="Xerión - O Nada No Caos Infinito (Interior)" loading="lazy">
-            </a>
-            <a href="02/09.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/09.jpg" alt="Xerión - O Nada No Caos Infinito (Cassette)" loading="lazy">
-            </a>
-          </div>
-        </div>
-
-           <!-- ELEMENTO 4: ERESHKIGAL / XERIÓN -->
-        <div class="artwork-entry">
-          <p class="artwork-caption">Ereshkigal/Xerión. (2021). <i>Mortem/Lamento Luminescente</i>. [LP]. Ourense, España: Nigra Mors.</p>
-          <div class="artwork-images">
-            <a href="02/10.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/10.jpg" alt="Ereshkigal/Xerión - Mortem/Lamento Luminescente (01)" loading="lazy">
-            </a>
-            <a href="02/11.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/11.jpg" alt="Ereshkigal/Xerión - Mortem/Lamento Luminescente (02)" loading="lazy">
-            </a>
-            <a href="02/12.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/12.jpg" alt="Ereshkigal/Xerión - Mortem/Lamento Luminescente (03)" loading="lazy">
-            </a>
-            <a href="02/02.png" target="_blank" rel="noopener" class="img-link disc-format">
-              <img src="02/02.png" alt="Ereshkigal/Xerión - Mortem/Lamento Luminescente (LP Cara A)" loading="lazy">
-            </a>
-            <a href="02/03.png" target="_blank" rel="noopener" class="img-link disc-format">
-              <img src="02/03.png" alt="Ereshkigal/Xerión - Mortem/Lamento Luminescente (LP Cara B)" loading="lazy">
-            </a>
-          </div>
-        </div>
-
-        <!-- ELEMENTO 5: EMPTY - BOX SET -->
-        <div class="artwork-entry">
-          <p class="artwork-caption">Empty. (2022). <i>The Legacy of Misery. The Old Iberian Crypts</i>. [Box Set]. Castellón de la Plana, España: A Fine Day to Die Records.</p>
-          <div class="artwork-images">
-            <a href="02/13.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/13.jpg" alt="Empty - The Legacy of Misery (01)" loading="lazy">
-            </a>
-            <a href="02/14.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/14.jpg" alt="Empty - The Legacy of Misery (02)" loading="lazy">
-            </a>
-            <a href="02/15.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/15.jpg" alt="Empty - The Legacy of Misery (03)" loading="lazy">
-            </a>
-            <a href="02/16.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/16.jpg" alt="Empty - The Legacy of Misery (04)" loading="lazy">
-            </a>
-            <a href="02/17.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/17.jpg" alt="Empty - The Legacy of Misery (05)" loading="lazy">
-            </a>
-            <a href="02/18.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/18.jpg" alt="Empty - The Legacy of Misery (06)" loading="lazy">
-            </a>
-            <a href="02/19.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/19.jpg" alt="Empty - The Legacy of Misery (07)" loading="lazy">
-            </a>
-            <a href="02/20.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/20.jpg" alt="Empty - The Legacy of Misery (08)" loading="lazy">
-            </a>
-            <a href="02/21.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/21.jpg" alt="Empty - The Legacy of Misery (09)" loading="lazy">
-            </a>
-            <a href="02/22.jpg" target="_blank" rel="noopener" class="img-link">
-              <img src="02/22.jpg" alt="Empty - The Legacy of Misery (10)" loading="lazy">
-            </a>
-          </div>
-        </div>
-
-      </div>
-    </main>
-  </div>
-
- <script>
-    const menuToggle = document.getElementById('menuToggle');
-    const sidebar = document.getElementById('sidebar');
-    const menuLinks = document.querySelectorAll('#mainMenu a');
-
-    menuToggle.addEventListener('click', function(e) {
-      e.preventDefault();
-      e.stopPropagation();
-      document.body.classList.toggle('sidebar-open');
-    });
-
-    sidebar.addEventListener('click', function(e) {
-      if (e.target === sidebar) {
-        document.body.classList.remove('sidebar-open');
-      }
-    });
-
-    function highlightTouchLink(e) {
-      if (e.touches && e.touches.length > 0) {
-        const touch = e.touches[0];
-        const target = document.elementFromPoint(touch.clientX, touch.clientY);
-        menuLinks.forEach(function(link) {
-          link.classList.remove('touch-hover');
-        });
-        if (target && target.closest('#mainMenu a')) {
-          target.closest('#mainMenu a').classList.add('touch-hover');
-        }
-      }
-    }
-
-    sidebar.addEventListener('touchstart', highlightTouchLink, { passive: true });
-    sidebar.addEventListener('touchmove', highlightTouchLink, { passive: true });
-    sidebar.addEventListener('touchend', function() {
-      menuLinks.forEach(function(link) {
-        link.classList.remove('touch-hover');
-      });
-    });
+const menuToggle = document.getElementById('menuToggle');
+const sidebar = document.getElementById('sidebar');
+const menuLinks = document.querySelectorAll('#mainMenu a');
+menuToggle.addEventListener('click', function(e) {
+e.preventDefault();
+e.stopPropagation();
+document.body.classList.toggle('sidebar-open');
+});
+sidebar.addEventListener('click', function(e) {
+if (e.target === sidebar) {
+document.body.classList.remove('sidebar-open');
+}
+});
+function highlightTouchLink(e) {
+if (e.touches && e.touches.length > 0) {
+const touch = e.touches[0];
+const target = document.elementFromPoint(touch.clientX, touch.clientY);
+menuLinks.forEach(function(link) {
+link.classList.remove('touch-hover');
+});
+if (target && target.closest('#mainMenu a')) {
+target.closest('#mainMenu a').classList.add('touch-hover');
+}
+}
+}
+sidebar.addEventListener('touchstart', highlightTouchLink, { passive: true });
+sidebar.addEventListener('touchmove', highlightTouchLink, { passive: true });
+sidebar.addEventListener('touchend', function() {
+menuLinks.forEach(function(link) {
+link.classList.remove('touch-hover');
+});
+});
   </script>
 </body>
 </html>
