@@ -68,6 +68,15 @@
       position: relative;
       overflow-x: hidden;
     }
+    .icono-social {
+  transition: filter 0.3s ease, transform 0.3s ease; /* Transición suave */
+}
+
+.icono-social:hover {
+  /* Convierte el icono gris oscuro a blanco puro */
+  filter: brightness(0) invert(1);
+}
+
     .top-banner {
       position: absolute; top: 0; left: 0; width: 100%; height: 360px;
       background-color: #252525;
@@ -199,10 +208,10 @@
           <li><a href="series.html">VIII. Series</a></li>
           <li style="display: flex; align-items: center; gap: 16px;">
             <a href="https://linktr.ee/brais.rp" target="_blank" rel="noopener" title="Linktree">
-              <img src="Iconos/Linktree.svg" alt="Linktree" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
+              <img src="Iconos/Linktree.svg" alt="Linktree" class="icono-social" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
             </a>
             <a href="https://vimeo.com/braisremeseiroportela/addictedtosatan" target="_blank" rel="noopener" title="Vimeo">
-              <img src="Iconos/Vimeo.svg" alt="Vimeo" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
+              <img src="Iconos/Vimeo.svg" alt="Vimeo" class="icono-social" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
             </a>
           </li>
         </ul>
