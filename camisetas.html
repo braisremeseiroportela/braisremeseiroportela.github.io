@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Diseños de camisetas e ilustraciones realizadas por Brais R. P. para bandas.">
-  <title>I. Camisetas — Brais Remeseiro Portela</title>
-  <link rel="canonical" href="https://braisremeseiroportela.github.io/camisetas.html" />
+<title>I. Camisetas — Brais Remeseiro Portela</title>
+   <link rel="canonical" href="https://braisremeseiroportela.github.io/camisetas.html" />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -208,6 +208,7 @@
       .artwork-images { gap: 22px; }
     }
   </style>
+
 </head>
 
 <body>
@@ -224,7 +225,7 @@
   </button>
 
   <div class="layout" id="mainLayout">
-    <aside class="sidebar" id="sidebar">
+              <aside class="sidebar" id="sidebar">
       <div class="profile-block">
         <img src="Profile.jpg" alt="Brais R. P." class="profile-pic">
         <h1 class="site-title" style="text-transform: none;">Brais R. P.</h1>
@@ -243,10 +244,10 @@
           <li><a href="series.html">VIII. Series</a></li>
           <li style="display: flex; align-items: center; gap: 16px;">
             <a href="https://linktr.ee/brais.rp" target="_blank" rel="noopener" title="Linktree">
-              <img src="Iconos/Linktree.svg" alt="Linktree">
+              <img src="Iconos/Linktree.svg" alt="Linktree" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
             </a>
             <a href="https://vimeo.com/braisremeseiroportela/addictedtosatan" target="_blank" rel="noopener" title="Vimeo">
-              <img src="Iconos/Vimeo.svg" alt="Vimeo">
+              <img src="Iconos/Vimeo.svg" alt="Vimeo" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
             </a>
           </li>
         </ul>
@@ -261,6 +262,9 @@
       </nav>
     </aside>
 
+
+
+
     <main class="content">
       <div class="post-box">
         <h2 class="section-roman-title">I.</h2>
@@ -268,40 +272,62 @@
         <div class="artwork-entry">
           <p class="artwork-caption">Camiseta para la banda <a href="https://metal-archives.com" target="_blank" rel="noopener">Bodybag</a> (2016).</p>
           <div class="artwork-images">
-Usa el código con precaución.
-Camiseta para la banda Ars Magna Umbrae (2017).
-const menuToggle = document.getElementById('menuToggle');
-const sidebar = document.getElementById('sidebar');
-const menuLinks = document.querySelectorAll('#mainMenu a');
-menuToggle.addEventListener('click', function(e) {
-e.preventDefault();
-e.stopPropagation();
-document.body.classList.toggle('sidebar-open');
-});
-sidebar.addEventListener('click', function(e) {
-if (e.target === sidebar) {
-document.body.classList.remove('sidebar-open');
-}
-});
-function highlightTouchLink(e) {
-if (e.touches && e.touches.length > 0) {
-const touch = e.touches[0];
-const target = document.elementFromPoint(touch.clientX, touch.clientY);
-menuLinks.forEach(function(link) {
-link.classList.remove('touch-hover');
-});
-if (target && target.closest('#mainMenu a')) {
-target.closest('#mainMenu a').classList.add('touch-hover');
-}
-}
-}
-sidebar.addEventListener('touchstart', highlightTouchLink, { passive: true });
-sidebar.addEventListener('touchmove', highlightTouchLink, { passive: true });
-sidebar.addEventListener('touchend', function() {
-menuLinks.forEach(function(link) {
-link.classList.remove('touch-hover');
-});
-});
+            <a href="01/01.jpg" target="_blank" rel="noopener" class="img-link">
+              <img src="01/01.jpg" alt="Camiseta para la banda Bodybag (2016)" loading="lazy">
+            </a>
+          </div>
+        </div>
+
+        <div class="artwork-entry">
+          <p class="artwork-caption">Camiseta para la banda Ars Magna Umbrae (2017).</p>
+          <div class="artwork-images">
+            <a href="01/02.jpg" target="_blank" rel="noopener" class="img-link">
+              <img src="01/02.jpg" alt="Camiseta para la banda Ars Magna Umbrae (2017)" loading="lazy">
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+ <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const sidebar = document.getElementById('sidebar');
+    const menuLinks = document.querySelectorAll('#mainMenu a');
+
+    menuToggle.addEventListener('click', function(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      document.body.classList.toggle('sidebar-open');
+    });
+
+    sidebar.addEventListener('click', function(e) {
+      if (e.target === sidebar) {
+        document.body.classList.remove('sidebar-open');
+      }
+    });
+
+    function highlightTouchLink(e) {
+      if (e.touches && e.touches.length > 0) {
+        const touch = e.touches[0];
+        const target = document.elementFromPoint(touch.clientX, touch.clientY);
+        menuLinks.forEach(function(link) {
+          link.classList.remove('touch-hover');
+        });
+        if (target && target.closest('#mainMenu a')) {
+          target.closest('#mainMenu a').classList.add('touch-hover');
+        }
+      }
+    }
+
+    sidebar.addEventListener('touchstart', highlightTouchLink, { passive: true });
+    sidebar.addEventListener('touchmove', highlightTouchLink, { passive: true });
+    sidebar.addEventListener('touchend', function() {
+      menuLinks.forEach(function(link) {
+        link.classList.remove('touch-hover');
+      });
+    });
   </script>
 </body>
 </html>
