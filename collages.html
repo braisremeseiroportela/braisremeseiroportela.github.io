@@ -6,7 +6,7 @@
   <meta name="description" content="Serie de collages digitales y obra gráfica de Brais R. P.">
   <title>III. Collages — Brais Remeseiro Portela</title>
     <link rel="canonical" href="https://braisremeseiroportela.github.io/collages.html" />
-  <style>
+   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       background-color: #1c1c1c;
@@ -34,11 +34,10 @@
       max-width: 1400px; margin: 0 auto; padding: 45px 40px;
     }
     aside.sidebar { width: 260px; flex-shrink: 0; margin-right: 30px; }
-        .profile-block {
+    .profile-block {
       width: 100%; height: 315px; display: flex; flex-direction: column;
       align-items: flex-start; justify-content: flex-start; padding-top: 130px; text-align: left;
     }
-
     .profile-pic {
       width: 108px; height: 108px; border-radius: 50%; object-fit: cover;
       margin: 0 0 22px 0; display: block; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
@@ -56,10 +55,45 @@
       text-decoration: none; color: #8c8c8c; font-size: 1.3rem; transition: color 0.15s ease;
     }
     nav.main-menu a:hover, nav.main-menu a.active, nav.main-menu a.touch-hover { color: #ffffff; }
-    .social-links { margin-top: 38px; }
-    .social-links a { display: inline-block; opacity: 0.75; transition: opacity 0.2s ease; }
-    .social-links a:hover { opacity: 1; }
-    .social-links img { width: 30px; height: 30px; display: block; }
+
+    /* Iconos sociales (Linktree y Vimeo) dentro del menú */
+    nav.main-menu a img {
+      width: 25px;
+      height: 25px;
+      display: block;
+      opacity: 0.55;
+      transition: opacity 0.15s ease, filter 0.15s ease;
+    }
+    nav.main-menu a:hover img,
+    nav.main-menu a:active img,
+    nav.main-menu a.touch-hover img {
+      opacity: 1 !important;
+      filter: brightness(0) invert(1) !important;
+    }
+
+    /* Botón flecha Arriba al final de la galería */
+    .back-to-top-wrap {
+      margin-top: 55px;
+      text-align: center;
+    }
+    .back-to-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: transparent;
+      border: none;
+      color: #8c8c8c;
+      font-family: inherit;
+      font-size: 1.05rem;
+      cursor: pointer;
+      padding: 6px 12px;
+      transition: color 0.15s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .back-to-top:hover,
+    .back-to-top:active {
+      color: #ffffff;
+    }
 
     /* Contenedor de portada y ventana de cada sección */
     main.content {
@@ -189,8 +223,6 @@
       }
       nav.main-menu a:hover, nav.main-menu a:active, nav.main-menu a:focus,
       nav.main-menu a.active, nav.main-menu a.touch-hover { color: #ffffff; }
-      .social-links { margin-top: 32px; text-align: left; }
-      .social-links img { width: 24px; height: 24px; }
       main.content { padding-top: 10px; }
       .post-box { padding: 32px 22px 50px 22px; }
       .section-roman-title { margin-bottom: 32px; }
@@ -200,6 +232,7 @@
       .artwork-images { gap: 22px; }
     }
   </style>
+
 </head>
 
 <body>
@@ -233,12 +266,12 @@
           <li><a href="fotografia.html">VI. Fotografía</a></li>
           <li><a href="posteres.html">VII. Pósteres</a></li>
           <li><a href="series.html">VIII. Series</a></li>
-          <li style="display: flex; align-items: center; gap: 16px;">
+                 <li style="display: flex; align-items: center; gap: 16px;">
             <a href="https://linktr.ee/brais.rp" target="_blank" rel="noopener" title="Linktree">
-              <img src="Iconos/Linktree.svg" alt="Linktree" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
+              <img src="Iconos/Linktree.svg" alt="Linktree">
             </a>
             <a href="https://vimeo.com/braisremeseiroportela/addictedtosatan" target="_blank" rel="noopener" title="Vimeo">
-              <img src="Iconos/Vimeo.svg" alt="Vimeo" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
+              <img src="Iconos/Vimeo.svg" alt="Vimeo">
             </a>
           </li>
         </ul>
@@ -288,10 +321,16 @@
             </a>
           </div>
         </div>
+
+        <div class="back-to-top-wrap">
+          <button type="button" class="back-to-top" onclick="window.scrollTo({ top: 0, behavior: 'smooth' });" aria-label="Subir al comienzo de la página">
+            &#8593; Arriba
+          </button>
+        </div>
+
       </div>
     </main>
   </div>
-
 
   <script>
     const menuToggle = document.getElementById('menuToggle');
