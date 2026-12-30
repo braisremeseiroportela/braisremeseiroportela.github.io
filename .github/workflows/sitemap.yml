@@ -27,10 +27,6 @@ jobs:
         with:
           base-url-path: https://braisremeseiroportela.github.io
           drop-html-extension: false
-          drop-index-html: true
-          exclude-urls: |
-            .*google54b74ae40b43dfb3\.html
-
 
       - name: Guardar sitemap.xml en el repositorio
         run: |
@@ -41,7 +37,7 @@ jobs:
           git push
 
       - name: Preparar archivos para Pages
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: '.'
 
