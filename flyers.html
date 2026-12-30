@@ -61,6 +61,45 @@
     .social-links a:hover { opacity: 1; }
     .social-links img { width: 30px; height: 30px; display: block; }
 
+    /* Iconos sociales (Linktree y Vimeo) dentro del menú */
+    nav.main-menu a img {
+      width: 25px;
+      height: 25px;
+      display: block;
+      opacity: 0.55;
+      transition: opacity 0.15s ease, filter 0.15s ease;
+    }
+    nav.main-menu a:hover img,
+    nav.main-menu a:active img,
+    nav.main-menu a.touch-hover img {
+      opacity: 1 !important;
+      filter: brightness(0) invert(1) !important;
+    }
+
+    /* Botón flecha Arriba al final de la galería */
+    .back-to-top-wrap {
+      margin-top: 55px;
+      text-align: center;
+    }
+    .back-to-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: transparent;
+      border: none;
+      color: #8c8c8c;
+      font-family: inherit;
+      font-size: 1.05rem;
+      cursor: pointer;
+      padding: 6px 12px;
+      transition: color 0.15s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .back-to-top:hover,
+    .back-to-top:active {
+      color: #ffffff;
+    }
+    
     /* Contenedor de portada y ventana de cada sección */
     main.content {
       flex: 1; display: flex; flex-direction: column; align-items: center; padding-top: 55px;
@@ -233,12 +272,12 @@
           <li><a href="fotografia.html">VI. Fotografía</a></li>
           <li><a href="posteres.html">VII. Pósteres</a></li>
           <li><a href="series.html">VIII. Series</a></li>
-          <li style="display: flex; align-items: center; gap: 16px;">
+                    <li style="display: flex; align-items: center; gap: 16px;">
             <a href="https://linktr.ee/brais.rp" target="_blank" rel="noopener" title="Linktree">
-              <img src="Iconos/Linktree.svg" alt="Linktree" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
+              <img src="Iconos/Linktree.svg" alt="Linktree">
             </a>
             <a href="https://vimeo.com/braisremeseiroportela/addictedtosatan" target="_blank" rel="noopener" title="Vimeo">
-              <img src="Iconos/Vimeo.svg" alt="Vimeo" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
+              <img src="Iconos/Vimeo.svg" alt="Vimeo">
             </a>
           </li>
         </ul>
@@ -284,7 +323,7 @@
           </div>
         </div>
 
-        <!-- BLOQUE 3: CHRISTFUCKINGCHRISTRECORDS -->
+                <!-- BLOQUE 3: CHRISTFUCKINGCHRISTRECORDS -->
         <div class="artwork-entry">
           <p class="artwork-caption">Flyer para el sello ChristFuckingChristRecords (2017).</p>
           <div class="artwork-images">
@@ -294,9 +333,16 @@
           </div>
         </div>
 
+        <div class="back-to-top-wrap">
+          <button type="button" class="back-to-top" onclick="window.scrollTo({ top: 0, behavior: 'smooth' });" aria-label="Subir al comienzo de la página">
+            &#8593; Arriba
+          </button>
+        </div>
+
       </div>
     </main>
   </div>
+
 
  <script>
     const menuToggle = document.getElementById('menuToggle');
