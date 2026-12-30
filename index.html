@@ -24,7 +24,6 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://braisremeseiroportela.github.io/">
      <!-- Datos estructurados reforzados con entidad Person + WebSite -->
-    <!-- Datos estructurados reforzados con entidad Person + WebSite -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -50,7 +49,6 @@
     ]
   }
   </script>
-
 
 <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -109,24 +107,20 @@
     }
     nav.main-menu a:hover, nav.main-menu a.active, nav.main-menu a.touch-hover { color: #ffffff; }
 
-        /* Iconos sociales: se iluminan en blanco al pasar el ratón */
-    .social-links { margin-top: 38px; }
-    .social-links a { 
-      display: inline-block; 
-      opacity: 0.55; 
-      transition: opacity 0.15s ease, filter 0.15s ease; 
+    /* Iconos sociales (Linktree y Vimeo) dentro del menú */
+    nav.main-menu a img {
+      width: 25px;
+      height: 25px;
+      display: block;
+      opacity: 0.55;
+      transition: opacity 0.15s ease, filter 0.15s ease;
     }
-    .social-links a:hover, 
-    .social-links a:active { 
-      opacity: 1 !important; 
+    nav.main-menu a:hover img,
+    nav.main-menu a:active img,
+    nav.main-menu a.touch-hover img {
+      opacity: 1 !important;
       filter: brightness(0) invert(1) !important;
     }
-    .social-links img { 
-      width: 30px; 
-      height: 30px; 
-      display: block; 
-    }
-
 
     /* Contenedor de portada */
     main.content {
@@ -181,8 +175,6 @@
       }
       nav.main-menu a:hover, nav.main-menu a:active, nav.main-menu a:focus,
       nav.main-menu a.active, nav.main-menu a.touch-hover { color: #ffffff; }
-      .social-links { margin-top: 32px; text-align: left; }
-      .social-links img { width: 24px; height: 24px; }
       main.content { width: 100%; max-width: 100%; padding-top: 10px; }
     }
   </style>
@@ -201,7 +193,7 @@
   </button>
 
   <div class="layout" id="mainLayout">
-        <aside class="sidebar" id="sidebar">
+    <aside class="sidebar" id="sidebar">
       <div class="profile-block">
         <img src="Profile.jpg" alt="Brais R. P." class="profile-pic">
         <h1 class="site-title" style="text-transform: none;">Brais R. P.</h1>
@@ -220,10 +212,10 @@
           <li><a href="series.html">VIII. Series</a></li>
           <li style="display: flex; align-items: center; gap: 16px;">
             <a href="https://linktr.ee/brais.rp" target="_blank" rel="noopener" title="Linktree">
-              <img src="Iconos/Linktree.svg" alt="Linktree" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
+              <img src="Iconos/Linktree.svg" alt="Linktree">
             </a>
             <a href="https://vimeo.com/braisremeseiroportela/addictedtosatan" target="_blank" rel="noopener" title="Vimeo">
-              <img src="Iconos/Vimeo.svg" alt="Vimeo" style="width: 25px; height: 25px; display: block; opacity: 0.75;">
+              <img src="Iconos/Vimeo.svg" alt="Vimeo">
             </a>
           </li>
         </ul>
@@ -237,7 +229,6 @@
         </div>
       </nav>
     </aside>
-
 
     <main class="content">
       <div class="artwork-container">
@@ -267,22 +258,22 @@
       if (e.touches && e.touches.length > 0) {
         const touch = e.touches[0];
         const target = document.elementFromPoint(touch.clientX, touch.clientY);
-        menuLinks.forEach(function(link) {
-          link.classList.remove('touch-hover');
-        });
-        if (target && target.closest('#mainMenu a')) {
-          target.closest('#mainMenu a').classList.add('touch-hover');
-        }
-      }
-    }
-
-    sidebar.addEventListener('touchstart', highlightTouchLink, { passive: true });
-    sidebar.addEventListener('touchmove', highlightTouchLink, { passive: true });
-    sidebar.addEventListener('touchend', function() {
-      menuLinks.forEach(function(link) {
-        link.classList.remove('touch-hover');
-      });
-    });
+Usa el código con precaución.
+menuLinks.forEach(function(link) {
+link.classList.remove('touch-hover');
+});
+if (target && target.closest('#mainMenu a')) {
+target.closest('#mainMenu a').classList.add('touch-hover');
+}
+}
+}
+sidebar.addEventListener('touchstart', highlightTouchLink, { passive: true });
+sidebar.addEventListener('touchmove', highlightTouchLink, { passive: true });
+sidebar.addEventListener('touchend', function() {
+menuLinks.forEach(function(link) {
+link.classList.remove('touch-hover');
+});
+});
   </script>
 </body>
 </html>
