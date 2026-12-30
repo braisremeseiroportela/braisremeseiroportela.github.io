@@ -4,6 +4,55 @@ on:
   push:
     branches:
       - main
+    paths-ignore:
+      - 'sitemap.xml'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Generar Sitemap
+        uses: cicirello/generate-sitemap@v1
+        with:
+          base-url-path: https://github.io
+          drop-html-extension: false
+          drop-index-html: true
+          exclude-urls: |
+            .*google54b74ae40b43dfb3\.html
+
+      - name: Guardar sitemap.xml en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add sitemap.xml
+          git diff --staged --quiet || git commit -m "Actualizar sitemap.xml"
+          git push
+
+      - name: Preparar archivos para Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+      - name: Publicar en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+name: Generar Sitemap y Publicar
+
+on:
+  push:
+    branches:
+      - main
 
 permissions:
   contents: read
