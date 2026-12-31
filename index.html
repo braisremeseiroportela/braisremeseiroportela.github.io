@@ -165,6 +165,7 @@
     }
 
                  /* Base ovalada difuminada de dandelions.mp4 con haz de linterna equilibrado */
+        /* Contenedor base ovalado bajo las sillas */
     .video-fondo-sillas {
       position: absolute;
       top: 295px;
@@ -179,26 +180,10 @@
       mix-blend-mode: screen;
       opacity: 0.34;
       pointer-events: none;
-      -webkit-mask-image: radial-gradient(ellipse at 50% 60%, black 26%, rgba(0, 0, 0, 0.42) 50%, transparent 72%);
-      mask-image: radial-gradient(ellipse at 50% 60%, black 26%, rgba(0, 0, 0, 0.42) 50%, transparent 72%);
     }
 
-    /* Haz neutro-cálido sutil que ilumina las flores sin teñirlas de amarillo */
-    .video-fondo-sillas::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: 3;
-      background: radial-gradient(
-        ellipse 52% 58% at 50% 62%,
-        rgba(255, 252, 245, 0.32) 0%,   /* Luz limpia para mantener las flores blancas */
-        rgba(210, 212, 215, 0.10) 48%,  /* Transición neutra equilibrada */
-        rgba(0, 0, 0, 0.62) 100%        /* Penumbra envolvente en los bordes */
-      );
-      mix-blend-mode: soft-light;
-      pointer-events: none;
-    }
-                  .video-fondo-sillas video {
+    /* Vídeo de gusanos al 75% con el mismo viñeteado proporcional ajustado a su escala */
+    .video-fondo-sillas video {
       position: absolute;
       top: 0;
       left: 0;
@@ -206,15 +191,16 @@
       height: 100%;
       object-fit: cover;
       object-position: center center;
-      transform: scale(0.75); /* Reduce los gusanos al 75% de su tamaño */
+      transform: scale(0.75);
       transform-origin: center center;
       display: block;
       filter: saturate(28%) contrast(160%) brightness(110%) blur(0.9px);
       opacity: 0;
       transition: opacity 1.6s ease-in-out;
+      /* Viñeteado aplicado directamente al vídeo para que acompañe al scale(0.75) sin cortes */
+      -webkit-mask-image: radial-gradient(ellipse at center, black 35%, rgba(0, 0, 0, 0.5) 58%, transparent 78%);
+      mask-image: radial-gradient(ellipse at center, black 35%, rgba(0, 0, 0, 0.5) 58%, transparent 78%);
     }
-
-
 
 
     /* Estado activo: visible en su posición fija */
@@ -228,9 +214,6 @@
       opacity: 0;
       z-index: 1;
     }
-
-
-
 
     /* Cruces y lápidas etéreas integradas en segundo plano */
     .cruces-etereas {
