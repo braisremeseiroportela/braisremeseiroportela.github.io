@@ -68,21 +68,22 @@
       overflow-x: hidden;
     }
  /* PEGA AQUÍ EL NUEVO BLOQUE */
-       .bg-video-portada {
+      .bg-video-portada {
       position: fixed;
-      top: 50%;
+      top: 68%; /* Lo baja por debajo del centro que tapa Portada.jpg */
       left: 50%;
       transform: translate(-50%, -50%);
       width: auto;
       height: auto;
       max-width: 100vw;
       max-height: 100vh;
-      z-index: 0; /* 1. Lo saca por encima del fondo del body */
-      opacity: 0.35;
+      z-index: 0; /* Por encima del fondo del body, pero por debajo de Portada.jpg y el menú */
+      opacity: 0.45;
       filter: contrast(140%);
       mix-blend-mode: screen;
       pointer-events: none;
     }
+
 
     .top-banner {
       position: absolute; top: 0; left: 0; width: 100%; height: 360px;
