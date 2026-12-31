@@ -34,6 +34,7 @@ jobs:
           git config user.email "github-actions[bot]@https://github.com"
           git add sitemap.xml
           git diff --staged --quiet || git commit -m "Actualizar sitemap.xml"
+          git pull --rebase
           git push
 
       - name: Preparar archivos para Pages
