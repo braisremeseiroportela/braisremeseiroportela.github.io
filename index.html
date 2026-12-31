@@ -198,14 +198,15 @@
       pointer-events: none;
     }
 
-    .video-fondo-sillas video {
+        .video-fondo-sillas video {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
-      /* Realza los blancos de las flores y equilibra el verde oscuro del fondo */
-      filter: saturate(32%) contrast(175%) brightness(108%);
+      /* Desaturación casi total (tirando a B/N) manteniendo las flores blancas y el contraste */
+      filter: saturate(10%) contrast(175%) brightness(108%);
     }
+
 
     /* Cruces y lápidas etéreas integradas en segundo plano */
     .cruces-etereas {
