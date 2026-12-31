@@ -147,7 +147,7 @@
       filter: brightness(0) invert(1) !important;
     }
 
-    /* Contenedor de portada */
+       /* Contenedor de portada */
     main.content {
       flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; padding-top: 55px;
     }
@@ -304,12 +304,17 @@
       </nav>
     </aside>
 
-    <main class="content">
+    <    <main class="content">
       <div class="artwork-container">
+        <div class="video-fondo-sillas">
+          <video autoplay muted loop playsinline>
+            <source src="dandelions.mp4" type="video/mp4">
+          </video>
+        </div>
         <img src="Portada.jpg" alt="Brais R. P. - Portada">
       </div>
     </main>
-  </div>
+
 
  <script>
     const menuToggle = document.getElementById('menuToggle');
