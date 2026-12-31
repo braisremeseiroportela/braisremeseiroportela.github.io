@@ -11,7 +11,7 @@
   <link rel="icon" href="/favicon.ico" sizes="any">
 
   <!-- iOS (iPhone / iPad) -->
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-ico<n.png">
 
   <!-- Android / Chrome -->
   <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
@@ -313,11 +313,17 @@
 </head>
 <body>
 
+ <body>
+
+  <!-- 1. Cabecera superior: ahora con el vídeo de las flores (dandelions.mp4) -->
   <div class="top-banner">
     <video autoplay muted loop playsinline>
-      <source src="worms.mp4" type="video/mp4">
+      <source src="dandelions.mp4" type="video/mp4">
     </video>
   </div>
+
+  <!-- (Aquí sigue tu botón móvil, menú lateral y Profile.jpg sin cambios) -->
+
 
   <button class="mobile-menu-toggle" id="menuToggle" aria-label="Abrir menú">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -368,14 +374,15 @@
       </nav>
         </aside>
 
-           <main class="content">
+          <main class="content">
       <div class="artwork-container">
-                    <div class="video-fondo-sillas">
+        <!-- 2. Base ovalada bajo las sillas: ahora con el vídeo de los gusanos (worms.mp4) -->
+        <div class="video-fondo-sillas">
           <video id="dandelionsA" class="activo" autoplay muted playsinline>
-            <source src="dandelions.mp4" type="video/mp4">
+            <source src="worms.mp4" type="video/mp4">
           </video>
           <video id="dandelionsB" muted playsinline preload="auto">
-            <source src="dandelions.mp4" type="video/mp4">
+            <source src="worms.mp4" type="video/mp4">
           </video>
           <!-- Aquí siguen tus cruces etéreas -->
           <div class="cruces-etereas">
