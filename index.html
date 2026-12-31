@@ -69,24 +69,45 @@
     }
  /* PEGA AQUÍ EL NUEVO BLOQUE */
   
-    /* Capa 2: Vídeo superpuesto encima (dandelions.mp4) también viñeteado */
-                  .bg-video-capa2 {
-      position: fixed;
-      top: 83%; /* Centro del 1er tercio inferior (66% a 100%) */
+        /* Contenedor de portada */
+    main.content {
+      flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; padding-top: 55px;
+    }
+    .artwork-container {
+      position: relative;
+      width: 100%;
+      max-width: 780px;
+    }
+    .artwork-container img {
+      position: relative;
+      z-index: 2; /* Mantiene la foto de las sillas por encima del vídeo */
+      width: 100%; height: auto; display: block; margin-bottom: 40px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    }
+
+    /* Vídeo centrado respecto a las sillas, en B/N teñido de #00008B */
+    .video-fondo-sillas {
+      position: absolute;
+      top: 50%;
       left: 50%;
       transform: translate(-50%, -50%);
-      width: 1050px; /* Más ancho que Portada.jpg (780px) para que sobresalga por ambos lados */
-      max-width: 96vw; /* Se adapta sin desbordar en pantallas estrechas o móvil */
-      height: auto;
-      z-index: 0;
-      opacity: 0.35;
-      /* Color natural recuperado, ligeramente desaturado y con un desenfoque suave */
-      filter: saturate(75%) contrast(120%) blur(1.5px);
-      mix-blend-mode: screen;
+      width: 1120px; /* Más grande que Portada.jpg (780px) para sobresalir alrededor */
+      max-width: 96vw;
+      z-index: 1;
+      background-color: #00008B; /* Color de tinte azul oscuro */
+      mix-blend-mode: screen; /* Funde el negro con el fondo de la web */
+      opacity: 0.85;
       pointer-events: none;
-      /* Viñeteado suave para fundir los bordes con el fondo oscuro */
       -webkit-mask-image: radial-gradient(ellipse at center, black 35%, rgba(0, 0, 0, 0.5) 58%, transparent 78%);
       mask-image: radial-gradient(ellipse at center, black 35%, rgba(0, 0, 0, 0.5) 58%, transparent 78%);
+    }
+
+    .video-fondo-sillas video {
+      width: 100%;
+      height: auto;
+      display: block;
+      filter: grayscale(100%) contrast(140%) brightness(135%) blur(1.5px);
+      mix-blend-mode: multiply; /* Tiñe las luces del vídeo en B/N con el #00008B del contenedor */
     }
 
 
@@ -242,17 +263,13 @@
   </style>
 </head>
 <body>
-
-  <video autoplay muted loop playsinline class="bg-video-capa2">
-    <source src="dandelions.mp4" type="video/mp4">
-  </video>
+<body>
 
   <div class="top-banner">
     <video autoplay muted loop playsinline>
       <source src="worms.mp4" type="video/mp4">
     </video>
   </div>
-
 
   <button class="mobile-menu-toggle" id="menuToggle" aria-label="Abrir menú">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
