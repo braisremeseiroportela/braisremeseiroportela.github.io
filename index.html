@@ -218,21 +218,6 @@
       opacity: 0;
       z-index: 1;
     }
-       /* Capa superior de dandelions superpuesta con nitidez para que se noten las flores sobre los gusanos */
-    .video-fondo-sillas video.tinte-dandelions {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 20%;
-      z-index: 3; /* Encima de ambos vídeos de worms */
-      opacity: 0.75; /* Mayor presencia visual de las flores */
-      filter: saturate(135%) contrast(155%) brightness(110%); /* Sin blur para que las flores se vean nítidas */
-      mix-blend-mode: screen; /* Proyecta las luces y colores de las flores directamente encima de los gusanos */
-      pointer-events: none;
-    }
 
 
       /* ==========================================================
@@ -363,19 +348,14 @@
 
              <main class="content">
       <div class="artwork-container">
-                <div class="video-fondo-sillas">
+                        <div class="video-fondo-sillas">
           <video id="dandelionsA" class="activo" autoplay muted playsinline preload="metadata">
             <source src="worms.mp4" type="video/mp4">
           </video>
           <video id="dandelionsB" muted playsinline preload="none">
             <source src="worms.mp4" type="video/mp4">
           </video>
-          <video class="tinte-dandelions" autoplay muted loop playsinline preload="metadata">
-            <source src="dandelions.mp4" type="video/mp4">
-          </video>
         </div>
-
-
         <img src="Portada.jpg" alt="Brais R. P. - Portada">
       </div>
     </main>
