@@ -197,14 +197,16 @@
       mix-blend-mode: soft-light;
       pointer-events: none;
     }
-          .video-fondo-sillas video {
+              .video-fondo-sillas video {
       position: absolute;
       top: 0;
       left: 0;
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center 15%; /* Desplaza la imagen hacia abajo para recortar las flores desenfocadas del borde inferior */
+      object-position: center 0%; /* Muestra el encuadre más alto posible, recortando al máximo por abajo */
+      transform: scale(1.12); /* Amplía un 12% para empujar fuera del marco las flores inferiores */
+      transform-origin: top center;
       display: block;
       filter: saturate(28%) contrast(160%) brightness(110%) blur(0.9px);
       opacity: 0;
