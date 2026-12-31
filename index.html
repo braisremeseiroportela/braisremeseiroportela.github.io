@@ -70,28 +70,24 @@
  /* PEGA AQUÍ EL NUEVO BLOQUE */
   
     /* Capa 2: Vídeo superpuesto encima (dandelions.mp4) también viñeteado */
-              .bg-video-capa2 {
+                  .bg-video-capa2 {
       position: fixed;
-      top: 50%;
+      top: 83%; /* Centro del 1er tercio inferior (66% a 100%) */
       left: 50%;
       transform: translate(-50%, -50%);
-      min-width: 100vw;
-      min-height: 100vh;
-      width: auto;
+      width: 1050px; /* Más ancho que Portada.jpg (780px) para que sobresalga por ambos lados */
+      max-width: 96vw; /* Se adapta sin desbordar en pantallas estrechas o móvil */
       height: auto;
-      object-fit: cover;
       z-index: 0;
-      opacity: 0.34;
-      filter: hue-rotate(155deg) saturate(45%) contrast(155%) brightness(108%);
+      opacity: 0.35;
+      /* Color natural recuperado, ligeramente desaturado y con un desenfoque suave */
+      filter: saturate(75%) contrast(120%) blur(1.5px);
       mix-blend-mode: screen;
       pointer-events: none;
-      -webkit-mask-image: radial-gradient(ellipse at center, black 25%, rgba(0, 0, 0, 0.45) 48%, transparent 70%);
-      mask-image: radial-gradient(ellipse at center, black 25%, rgba(0, 0, 0, 0.45) 48%, transparent 70%);
+      /* Viñeteado suave para fundir los bordes con el fondo oscuro */
+      -webkit-mask-image: radial-gradient(ellipse at center, black 35%, rgba(0, 0, 0, 0.5) 58%, transparent 78%);
+      mask-image: radial-gradient(ellipse at center, black 35%, rgba(0, 0, 0, 0.5) 58%, transparent 78%);
     }
-
-
-
-
 
 
     .top-banner {
