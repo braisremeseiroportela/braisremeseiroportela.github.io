@@ -189,21 +189,21 @@
       /* Máxima nitidez (sin blur) y color original suavemente desaturado */
       filter: saturate(45%) contrast(135%) brightness(105%);
     }
-    /* Capa de murciélagos emergiendo desde la oscuridad en la parte baja de la hierba */
+        /* Capa de murciélagos volando POR ENCIMA de la hierba */
     .video-murcielagos {
       position: absolute;
-      top: 410px;
+      top: 295px; /* Misma altura exacta que la hierba (dandelions.mp4) */
       left: 50%;
       transform: translateX(-50%);
       width: 1120px;
-      height: 380px;
+      height: 460px;
       max-width: 96vw;
-      z-index: 1;
-      mix-blend-mode: screen;
-      opacity: 0.35;
+      z-index: 1; /* Por encima de dandelions.mp4 (al ir después en HTML) y debajo de Portada.jpg (z-index: 2) */
+      mix-blend-mode: multiply; /* Si los murciélagos son siluetas oscuras sobre fondo claro, se recortan encima de la hierba */
+      opacity: 0.65;
       pointer-events: none;
-      -webkit-mask-image: radial-gradient(ellipse at center, black 30%, rgba(0, 0, 0, 0.45) 55%, transparent 76%);
-      mask-image: radial-gradient(ellipse at center, black 30%, rgba(0, 0, 0, 0.45) 55%, transparent 76%);
+      -webkit-mask-image: radial-gradient(ellipse at center, black 35%, rgba(0, 0, 0, 0.5) 58%, transparent 78%);
+      mask-image: radial-gradient(ellipse at center, black 35%, rgba(0, 0, 0, 0.5) 58%, transparent 78%);
     }
 
     .video-murcielagos video {
@@ -211,8 +211,9 @@
       height: 100%;
       object-fit: cover;
       display: block;
-      filter: grayscale(100%) contrast(155%) brightness(110%);
+      filter: grayscale(100%) contrast(180%) brightness(120%);
     }
+
 
 
 
