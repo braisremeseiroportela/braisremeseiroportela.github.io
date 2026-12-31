@@ -163,7 +163,7 @@
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
     }
 
-              /* Base ovalada difuminada de dandelions.mp4 con efecto haz de linterna */
+                 /* Base ovalada difuminada de dandelions.mp4 con haz de linterna equilibrado */
     .video-fondo-sillas {
       position: absolute;
       top: 295px;
@@ -176,24 +176,23 @@
       border-radius: 50%;
       overflow: hidden;
       mix-blend-mode: screen;
-      opacity: 0.30; /* Sube ligeramente para compensar la penumbra exterior de la linterna */
+      opacity: 0.34;
       pointer-events: none;
-      /* La máscara estrecha el haz de luz: brillante en el núcleo (22%) y cayendo rápido hacia la oscuridad (68%) */
-      -webkit-mask-image: radial-gradient(ellipse at 50% 62%, black 22%, rgba(0, 0, 0, 0.35) 45%, transparent 68%);
-      mask-image: radial-gradient(ellipse at 50% 62%, black 22%, rgba(0, 0, 0, 0.35) 45%, transparent 68%);
+      -webkit-mask-image: radial-gradient(ellipse at 50% 60%, black 26%, rgba(0, 0, 0, 0.42) 50%, transparent 72%);
+      mask-image: radial-gradient(ellipse at 50% 60%, black 26%, rgba(0, 0, 0, 0.42) 50%, transparent 72%);
     }
 
-    /* Haz de luz suave de linterna proyectado hacia el interior del campo */
+    /* Haz neutro-cálido sutil que ilumina las flores sin teñirlas de amarillo */
     .video-fondo-sillas::after {
       content: "";
       position: absolute;
       inset: 0;
       z-index: 3;
       background: radial-gradient(
-        ellipse 48% 55% at 50% 65%,
-        rgba(235, 225, 200, 0.38) 0%,   /* Núcleo cálido tenue de linterna */
-        rgba(180, 175, 160, 0.12) 45%,  /* Halo intermedio suave */
-        rgba(0, 0, 0, 0.65) 100%        /* Penumbra alrededor del haz */
+        ellipse 52% 58% at 50% 62%,
+        rgba(255, 252, 245, 0.32) 0%,   /* Luz limpia para mantener las flores blancas */
+        rgba(210, 212, 215, 0.10) 48%,  /* Transición neutra equilibrada */
+        rgba(0, 0, 0, 0.62) 100%        /* Penumbra envolvente en los bordes */
       );
       mix-blend-mode: soft-light;
       pointer-events: none;
@@ -204,18 +203,18 @@
       height: 100%;
       object-fit: cover;
       display: block;
-      /* Contraste medio-alto propio de luz puntual nocturna en el campo */
-      filter: saturate(38%) contrast(155%) brightness(95%);
+      /* Realza los blancos de las flores y equilibra el verde oscuro del fondo */
+      filter: saturate(32%) contrast(175%) brightness(108%);
     }
 
-    /* Cruces y lápidas etéreas alcanzadas suavemente por el haz de luz */
+    /* Cruces y lápidas etéreas integradas en segundo plano */
     .cruces-etereas {
       position: absolute;
       inset: 0;
       width: 100%;
       height: 100%;
       z-index: 2;
-      opacity: 0.42;
+      opacity: 0.40;
       filter: blur(2.5px);
       mix-blend-mode: soft-light;
       pointer-events: none;
@@ -226,6 +225,7 @@
       height: 100%;
       display: block;
     }
+
 
       
 
