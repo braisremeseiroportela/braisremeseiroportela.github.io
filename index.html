@@ -163,9 +163,7 @@
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
     }
 
-          /* Vídeo separado por debajo de la cabecera y centrado horizontalmente respecto a las sillas */
-           /* Base ovalada difuminada de dandelions.mp4 bajo la imagen de las sillas */
-   
+              /* Base ovalada difuminada de dandelions.mp4 con efecto haz de linterna */
     .video-fondo-sillas {
       position: absolute;
       top: 295px;
@@ -175,13 +173,30 @@
       height: 460px;
       max-width: 96vw;
       z-index: 1;
-      border-radius: 50%; /* Forma ovalada en la base */
+      border-radius: 50%;
       overflow: hidden;
       mix-blend-mode: screen;
-      opacity: 0.24;
+      opacity: 0.30; /* Sube ligeramente para compensar la penumbra exterior de la linterna */
       pointer-events: none;
-      -webkit-mask-image: radial-gradient(ellipse at center, black 32%, rgba(0, 0, 0, 0.45) 56%, transparent 74%);
-      mask-image: radial-gradient(ellipse at center, black 32%, rgba(0, 0, 0, 0.45) 56%, transparent 74%);
+      /* La máscara estrecha el haz de luz: brillante en el núcleo (22%) y cayendo rápido hacia la oscuridad (68%) */
+      -webkit-mask-image: radial-gradient(ellipse at 50% 62%, black 22%, rgba(0, 0, 0, 0.35) 45%, transparent 68%);
+      mask-image: radial-gradient(ellipse at 50% 62%, black 22%, rgba(0, 0, 0, 0.35) 45%, transparent 68%);
+    }
+
+    /* Haz de luz suave de linterna proyectado hacia el interior del campo */
+    .video-fondo-sillas::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      background: radial-gradient(
+        ellipse 48% 55% at 50% 65%,
+        rgba(235, 225, 200, 0.38) 0%,   /* Núcleo cálido tenue de linterna */
+        rgba(180, 175, 160, 0.12) 45%,  /* Halo intermedio suave */
+        rgba(0, 0, 0, 0.65) 100%        /* Penumbra alrededor del haz */
+      );
+      mix-blend-mode: soft-light;
+      pointer-events: none;
     }
 
     .video-fondo-sillas video {
@@ -189,18 +204,19 @@
       height: 100%;
       object-fit: cover;
       display: block;
-      filter: saturate(45%) contrast(135%) brightness(105%);
+      /* Contraste medio-alto propio de luz puntual nocturna en el campo */
+      filter: saturate(38%) contrast(155%) brightness(95%);
     }
 
-    /* Cruces y lápidas etéreas integradas en segundo plano dentro de la hierba */
+    /* Cruces y lápidas etéreas alcanzadas suavemente por el haz de luz */
     .cruces-etereas {
       position: absolute;
       inset: 0;
       width: 100%;
       height: 100%;
       z-index: 2;
-      opacity: 0.38;
-      filter: blur(2.5px); /* Las difumina para que parezcan surgir de la niebla/hierba */
+      opacity: 0.42;
+      filter: blur(2.5px);
       mix-blend-mode: soft-light;
       pointer-events: none;
     }
