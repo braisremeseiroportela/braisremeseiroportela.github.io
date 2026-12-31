@@ -197,7 +197,7 @@
       mix-blend-mode: soft-light;
       pointer-events: none;
     }
-        .video-fondo-sillas video {
+    .video-fondo-sillas video {
       position: absolute;
       top: 0;
       left: 0;
@@ -206,24 +206,22 @@
       object-fit: cover;
       display: block;
       filter: saturate(10%) contrast(160%) brightness(110%) blur(0.9px);
-      transform: translateY(-35px);
       opacity: 0;
-      transition: transform 2.2s cubic-bezier(0.22, 1, 0.36, 1), opacity 1.5s ease-in-out;
+      transition: opacity 1.6s ease-in-out;
     }
 
-    /* Estado activo: desciende suavemente a su sitio y se muestra al 100% */
+    /* Estado activo: visible en su posición fija */
     .video-fondo-sillas video.activo {
-      transform: translateY(0);
       opacity: 1;
       z-index: 2;
     }
 
-    /* Estado de salida: se mantiene quieto en su sitio mientras se desvanece */
+    /* Estado de salida: se desvanece suavemente sin moverse */
     .video-fondo-sillas video.saliendo {
-      transform: translateY(0);
       opacity: 0;
       z-index: 1;
     }
+
 
 
 
