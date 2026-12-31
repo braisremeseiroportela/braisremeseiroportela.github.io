@@ -164,17 +164,18 @@
     }
 
     /* Vídeo centrado respecto a las sillas, en B/N teñido de #00008B */
+       /* Vídeo centrado respecto a las sillas, en tono infrarrojo azulado y extendido hasta Vampyr.gif */
     .video-fondo-sillas {
       position: absolute;
-      top: 50%;
+      top: 56%; /* Desplaza ligeramente el centro hacia abajo para llegar hasta Vampyr.gif */
       left: 50%;
       transform: translate(-50%, -50%);
       width: 1120px;
+      height: 560px; /* Cubre desde la línea inferior de la cabecera hasta la altura del GIF de Vampyr */
       max-width: 96vw;
       z-index: 1;
-      background-color: #00008B;
       mix-blend-mode: screen;
-      opacity: 0.9;
+      opacity: 0.42;
       pointer-events: none;
       -webkit-mask-image: radial-gradient(ellipse at center, black 35%, rgba(0, 0, 0, 0.5) 58%, transparent 78%);
       mask-image: radial-gradient(ellipse at center, black 35%, rgba(0, 0, 0, 0.5) 58%, transparent 78%);
@@ -182,10 +183,11 @@
 
     .video-fondo-sillas video {
       width: 100%;
-      height: auto;
+      height: 100%;
+      object-fit: cover;
       display: block;
-      filter: grayscale(100%) contrast(150%) brightness(150%) blur(1.5px);
-      mix-blend-mode: multiply;
+      /* Tono infrarrojo azulado frío y desaturado */
+      filter: hue-rotate(185deg) saturate(55%) contrast(155%) brightness(110%) blur(1.5px);
     }
 
      /* ==========================================================
