@@ -76,18 +76,19 @@
       z-index: 0;
     }
 
-    .    .top-banner video {
+        .top-banner video {
       position: absolute;
-      top: 50%;
+      top: 25%; /* Desplaza el vídeo hacia arriba para recortar el cielo */
       left: 0;
       width: 100%;
       height: auto;
       transform: translateY(-50%);
-      filter: saturate(125%) contrast(135%) brightness(105%); /* Recupera y potencia el color natural sin blanco y negro */
-      opacity: 0.42; /* Sube la opacidad desde 0.18 para que las flores destaquen claramente */
-      mix-blend-mode: screen;
+      filter: saturate(40%) contrast(150%) brightness(115%);
+      opacity: 0.25;
+      mix-blend-mode: multiply;
       pointer-events: none;
     }
+
 
     .mobile-menu-toggle { display: none; }
     .layout {
