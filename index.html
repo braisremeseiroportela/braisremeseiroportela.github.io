@@ -183,7 +183,7 @@
       mask-image: radial-gradient(ellipse at center, black 35%, rgba(0, 0, 0, 0.5) 58%, transparent 78%);
     }
 
-    .video-fondo-sillas video {
+        .video-fondo-sillas video {
       position: absolute;
       top: 0;
       left: 0;
@@ -192,10 +192,11 @@
       object-fit: cover;
       object-position: center center;
       display: block;
-      filter: saturate(28%) contrast(160%) brightness(110%) blur(0.9px);
+      filter: saturate(28%) contrast(160%) brightness(110%);
       opacity: 0;
       transition: opacity 1.6s ease-in-out;
     }
+
 
     /* Estado activo: visible en su posición fija */
     .video-fondo-sillas video.activo {
