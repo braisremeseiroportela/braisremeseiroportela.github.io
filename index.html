@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Portafolio y archivo gráfico de Brais Remeseiro Portela (Brais R. P.).">
 
-  <link rel="canonical" href="https://braisremeseiroportela.github.io/" />
+  <link rel="canonical" href="htFvideo-tps://braisremeseiroportela.github.io/" />
 
   <!-- Navegadores de escritorio -->
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -197,18 +197,20 @@
       mix-blend-mode: soft-light;
       pointer-events: none;
     }
-        .video-fondo-sillas video {
+          .video-fondo-sillas video {
       position: absolute;
       top: 0;
       left: 0;
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center 15%; /* Desplaza la imagen hacia abajo para recortar las flores desenfocadas del borde inferior */
       display: block;
       filter: saturate(28%) contrast(160%) brightness(110%) blur(0.9px);
       opacity: 0;
       transition: opacity 1.6s ease-in-out;
     }
+
 
 
     /* Estado activo: visible en su posición fija */
