@@ -218,28 +218,6 @@
       z-index: 1;
     }
 
-    /* Cruces y lápidas etéreas integradas en segundo plano */
-    .cruces-etereas {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      z-index: 2;
-      opacity: 0.40;
-      filter: blur(2.5px);
-      mix-blend-mode: soft-light;
-      pointer-events: none;
-    }
-
-    .cruces-etereas svg {
-      width: 100%;
-      height: 100%;
-      display: block;
-    }
-
-
-      
-
      /* ==========================================================
        VERSIÓN MÓVIL
        ========================================================== */
@@ -362,9 +340,8 @@
       </nav>
         </aside>
 
-          <main class="content">
+             <main class="content">
       <div class="artwork-container">
-        <!-- 2. Base ovalada bajo las sillas: ahora con el vídeo de los gusanos (worms.mp4) -->
         <div class="video-fondo-sillas">
           <video id="dandelionsA" class="activo" autoplay muted playsinline>
             <source src="worms.mp4" type="video/mp4">
@@ -372,28 +349,12 @@
           <video id="dandelionsB" muted playsinline preload="auto">
             <source src="worms.mp4" type="video/mp4">
           </video>
-          <!-- Aquí siguen tus cruces etéreas -->
-          <div class="cruces-etereas">
-            <svg viewBox="0 0 1120 460" preserveAspectRatio="xMidYMax slice" fill="#d8d8d8">
-              <!-- Cruz izquierda lejana -->
-              <path d="M230,220 h14 v38 h34 v14 h-34 v95 h-14 v-95 h-34 v-14 h34 z" opacity="0.55"/>
-              <!-- Lápida arqueada izquierda -->
-              <path d="M310,295 a26,26 0 0,1 52,0 v75 h-52 z" opacity="0.4"/>
-              <!-- Cruz central-izquierda inclinada -->
-              <path d="M415,245 h12 v32 h28 v12 h-28 v80 h-12 v-80 h-28 v-12 h28 z" transform="rotate(-4 421 300)" opacity="0.45"/>
-              <!-- Cruz derecha principal -->
-              <path d="M845,205 h16 v42 h38 v15 h-38 v105 h-16 v-105 h-38 v-15 h38 z" opacity="0.6"/>
-              <!-- Lápida gótica derecha -->
-              <path d="M745,285 l24,-22 l24,22 v85 h-48 z" opacity="0.45"/>
-              <!-- Cruz pequeña extrema derecha -->
-              <path d="M935,260 h10 v26 h22 v10 h-22 v68 h-10 v-68 h-22 v-10 h22 z" transform="rotate(3 940 310)" opacity="0.4"/>
-            </svg>
-          </div>
         </div>
 
         <img src="Portada.jpg" alt="Brais R. P. - Portada">
       </div>
     </main>
+
 
   </div>
 
