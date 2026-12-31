@@ -197,24 +197,33 @@
       mix-blend-mode: soft-light;
       pointer-events: none;
     }
-    .video-fondo-sillas video {
+        .video-fondo-sillas video {
+      position: absolute;
+      top: 0;
+      left: 0;
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
       filter: saturate(10%) contrast(160%) brightness(110%) blur(0.9px);
+      transform: translateY(-35px);
+      opacity: 0;
+      transition: transform 2.2s cubic-bezier(0.22, 1, 0.36, 1), opacity 1.5s ease-in-out;
+    }
+
+    /* Estado activo: desciende suavemente a su sitio y se muestra al 100% */
+    .video-fondo-sillas video.activo {
       transform: translateY(0);
       opacity: 1;
-      transition: transform 1.8s cubic-bezier(0.22, 1, 0.36, 1), opacity 1.4s ease;
+      z-index: 2;
     }
 
-    /* Estado inicial oculto arriba antes de descender suavemente */
-    .video-fondo-sillas video.reiniciando {
-      transition: none !important;
-      transform: translateY(-28px);
+    /* Estado de salida: se mantiene quieto en su sitio mientras se desvanece */
+    .video-fondo-sillas video.saliendo {
+      transform: translateY(0);
       opacity: 0;
+      z-index: 1;
     }
-
 
 
 
@@ -358,11 +367,14 @@
 
            <main class="content">
       <div class="artwork-container">
-                <div class="video-fondo-sillas">
-          <video id="videoDandelions" autoplay muted playsinline>
+                    <div class="video-fondo-sillas">
+          <video id="dandelionsA" class="activo" autoplay muted playsinline>
             <source src="dandelions.mp4" type="video/mp4">
           </video>
-          <!-- Siluetas etéreas de cruces y lápidas integradas en la hierba -->
+          <video id="dandelionsB" muted playsinline preload="auto">
+            <source src="dandelions.mp4" type="video/mp4">
+          </video>
+          <!-- Aquí siguen tus cruces etéreas -->
           <div class="cruces-etereas">
             <svg viewBox="0 0 1120 460" preserveAspectRatio="xMidYMax slice" fill="#d8d8d8">
               <!-- Cruz izquierda lejana -->
