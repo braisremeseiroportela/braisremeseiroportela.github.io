@@ -163,15 +163,14 @@
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
     }
 
-    /* Vídeo centrado respecto a las sillas, en B/N teñido de #00008B */
-       /* Vídeo centrado respecto a las sillas, en tono infrarrojo azulado y extendido hasta Vampyr.gif */
+        /* Vídeo separado por debajo de la cabecera y centrado horizontalmente respecto a las sillas */
     .video-fondo-sillas {
       position: absolute;
-      top: 56%; /* Desplaza ligeramente el centro hacia abajo para llegar hasta Vampyr.gif */
+      top: 295px; /* Empieza 35px por debajo del corte de la cabecera, sin superponerse nunca */
       left: 50%;
-      transform: translate(-50%, -50%);
+      transform: translateX(-50%);
       width: 1120px;
-      height: 560px; /* Cubre desde la línea inferior de la cabecera hasta la altura del GIF de Vampyr */
+      height: 460px; /* Llega hasta la altura del GIF de Vampyr dejando margen arriba */
       max-width: 96vw;
       z-index: 1;
       mix-blend-mode: screen;
@@ -181,14 +180,6 @@
       mask-image: radial-gradient(ellipse at center, black 35%, rgba(0, 0, 0, 0.5) 58%, transparent 78%);
     }
 
-    .video-fondo-sillas video {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      /* Tono infrarrojo azulado frío y desaturado */
-      filter: hue-rotate(185deg) saturate(55%) contrast(155%) brightness(110%) blur(1.5px);
-    }
 
      /* ==========================================================
        VERSIÓN MÓVIL
