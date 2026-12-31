@@ -440,19 +440,45 @@
     });
 
     // PEGA AQUÍ EL NUEVO CÓDIGO:
-    const videoDandelions = document.getElementById('videoDandelions');
-    if (videoDandelions) {
-      videoDandelions.addEventListener('ended', function() {
-        videoDandelions.classList.add('reiniciando');
-        videoDandelions.currentTime = 0;
+     const vidA = document.getElementById('dandelionsA');
+    const vidB = document.getElementById('dandelionsB');
 
-        requestAnimationFrame(function() {
+    if (vidA && vidB) {
+      let actual = vidA;
+      let siguiente = vidB;
+      let cambiando = false;
+
+      function supervisarRelevo() {
+        if (!cambiando && actual.duration && (actual.duration - actual.currentTime <= 1.6)) {
+          cambiando = true;
+
+          // Prepara el siguiente vídeo arriba del todo y arranca su descenso
+          siguiente.classList.remove('saliendo', 'activo');
+          siguiente.currentTime = 0;
+          siguiente.play();
+
           requestAnimationFrame(function() {
-            videoDandelions.classList.remove('reiniciando');
-            videoDandelions.play();
+            requestAnimationFrame(function() {
+              siguiente.classList.add('activo');
+              actual.classList.remove('activo');
+              actual.classList.add('saliendo');
+            });
           });
-        });
-      });
+
+          // Intercambia los papeles cuando termina el fundido
+          setTimeout(function() {
+            actual.pause();
+            actual.classList.remove('saliendo');
+            const temp = actual;
+            actual = siguiente;
+            siguiente = temp;
+            cambiando = false;
+          }, 1600);
+        }
+        requestAnimationFrame(supervisarRelevo);
+      }
+
+      requestAnimationFrame(supervisarRelevo);
     }
   </script>
 </body>
